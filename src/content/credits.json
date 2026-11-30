@@ -23,12 +23,6 @@
   "author": "BengalClub1827",
   "license": "CC BY-SA 4.0"
  },
- "pendula-bronce": {
-  "file": "Antique clock in Katowice shop.JPG",
-  "url": "https://commons.wikimedia.org/wiki/File:Antique_clock_in_Katowice_shop.JPG",
-  "author": "myself (User:Piotrus)",
-  "license": "CC BY-SA 3.0"
- },
  "escalera-modernista": {
   "file": "Casa Comalat interior 19.jpg",
   "url": "https://commons.wikimedia.org/wiki/File:Casa_Comalat_interior_19.jpg",
@@ -39,24 +33,6 @@
   "file": "Casa Comalat interior 20.jpg",
   "url": "https://commons.wikimedia.org/wiki/File:Casa_Comalat_interior_20.jpg",
   "author": "Stefanrevollo",
-  "license": "CC BY-SA 4.0"
- },
- "portal-modernista-comalat": {
-  "file": "Casa Comalat back facade 20.JPG",
-  "url": "https://commons.wikimedia.org/wiki/File:Casa_Comalat_back_facade_20.JPG",
-  "author": "Stefanrevollo",
-  "license": "CC BY-SA 4.0"
- },
- "portada-casa-lactancia": {
-  "file": "Casa de la Lactància (52058749509).jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Lactància_(52058749509).jpg",
-  "author": "Kent Wang from Barcelona, Spain",
-  "license": "CC BY-SA 2.0"
- },
- "biombo-vidriera": {
-  "file": "MuseuModernisme-Vidal-Cloissone-3040.JPG",
-  "url": "https://commons.wikimedia.org/wiki/File:MuseuModernisme-Vidal-Cloissone-3040.JPG",
-  "author": "Amadalvarez",
   "license": "CC BY-SA 4.0"
  },
  "salon-espejos": {
@@ -71,29 +47,11 @@
   "author": "CNEcija12345",
   "license": "CC BY-SA 4.0"
  },
- "reloj-bolsillo-sombra": {
-  "file": "Dülmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, \"What if\" -- 2023 -- 6686 (kreativ 2).jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:Dülmen,_Kirchspiel,_ehem._Sondermunitionslager_Visbeck,_\"What_if\"_--_2023_--_6686_(kreativ_2).jpg",
-  "author": "Dietmar Rabich",
-  "license": "CC BY-SA 4.0"
- },
- "maquinaria-reloj-oro": {
-  "file": "Lip pocket watch.jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:Lip_pocket_watch.jpg",
-  "author": "Peccando",
-  "license": "CC0"
- },
  "alfombra-persa": {
   "file": "Antique Persian Sultanabad Rug with an Ivory Field.jpg",
   "url": "https://commons.wikimedia.org/wiki/File:Antique_Persian_Sultanabad_Rug_with_an_Ivory_Field.jpg",
   "author": "Nazmiyal Collection",
   "license": "CC BY 4.0"
- },
- "fachada-ceramica": {
-  "file": "176 Fonda Europa (Granollers), plafons ceràmics de Gardy Artigas.jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:176_Fonda_Europa_(Granollers),_plafons_ceràmics_de_Gardy_Artigas.jpg",
-  "author": "Enfo",
-  "license": "CC BY-SA 3.0"
  },
  "puerta-casa-calvet": {
   "file": "Casa Calvet, entrada.jpg",
@@ -106,12 +64,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Gaudi's_chair_for_Casa_Calvet_-_Casa_Milà_-_Barcelona_2014_(2).JPG",
   "author": "José Luiz",
   "license": "CC BY-SA 3.0"
- },
- "fachada-calvet": {
-  "file": "Gaudí Calvet.jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:Gaudí_Calvet.jpg",
-  "author": "Canaan",
-  "license": "CC BY-SA 4.0"
  },
  "porcelana-estanteria": {
   "file": "2024.05.01 Nowogrodek Navahrudak Vintage Shop Old Porcelaine.jpg",
@@ -154,5 +106,53 @@
   "url": "https://commons.wikimedia.org/wiki/File:Antique_mirrors_72.jpg",
   "author": "CNEcija12345",
   "license": "CC BY-SA 4.0"
+ },
+ "monedas-bronce-vitrina": {
+  "file": "Roman coins Augst museum.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Roman_coins_Augst_museum.jpg",
+  "author": "Ad Meskens",
+  "license": "CC BY-SA 3.0"
+ },
+ "monedas-expositor": {
+  "file": "Roman coins and Eastern Roman coins.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Roman_coins_and_Eastern_Roman_coins.jpg",
+  "author": "Hedda Gabler",
+  "license": "CC BY-SA 4.0"
+ },
+ "billete-antiguo-kronen": {
+  "file": "Banknote 20 kronen 1918 obverse II. AUFLAGE.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Banknote_20_kronen_1918_obverse_II._AUFLAGE.jpg",
+  "author": "Österreichisch-ungarische Bank, Josef Pfeiffer",
+  "license": "CC0"
+ },
+ "abrigos-piel-percha": {
+  "file": "Secondhand vintage fur coats and shawls in Prague shop.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Secondhand_vintage_fur_coats_and_shawls_in_Prague_shop.jpg",
+  "author": "MAKY.OREL",
+  "license": "CC0"
+ },
+ "abrigo-vison": {
+  "file": "Aleutian mink fur coat 1950 (1).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Aleutian_mink_fur_coat_1950_(1).jpg",
+  "author": "Libricool (talk) 10:23, 12 October 2010 (UTC)",
+  "license": "Public domain"
+ },
+ "collar-joya-antigua": {
+  "file": "Art Deco style jewelry, 1915-1930, designed by Paul Flato - National Museum of American History - DSC06240.JPG",
+  "url": "https://commons.wikimedia.org/wiki/File:Art_Deco_style_jewelry,_1915-1930,_designed_by_Paul_Flato_-_National_Museum_of_American_History_-_DSC06240.JPG",
+  "author": "Daderot",
+  "license": "CC0"
+ },
+ "brazalete-art-deco": {
+  "file": "Art Deco style jewelry, 1915-1930, designed by Paul Flato - National Museum of American History - DSC06243.JPG",
+  "url": "https://commons.wikimedia.org/wiki/File:Art_Deco_style_jewelry,_1915-1930,_designed_by_Paul_Flato_-_National_Museum_of_American_History_-_DSC06243.JPG",
+  "author": "Daderot",
+  "license": "CC0"
+ },
+ "broche-perlas": {
+  "file": "Brooch (England), 18th century (CH 18800413).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Brooch_(England),_18th_century_(CH_18800413).jpg",
+  "author": "\nUnknown artistUnknown artist",
+  "license": "Public domain"
  }
 }

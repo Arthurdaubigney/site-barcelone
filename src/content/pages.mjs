@@ -24,7 +24,7 @@ const serviceSchema = (name, description, path) => ({
 const faqHome = [
   { q: '¿La tasación a domicilio tiene algún coste?', a: 'No. La visita y la tasación orientativa son gratuitas y sin compromiso, en Barcelona y en el resto de Cataluña. Solo si necesita un informe pericial escrito y firmado (para notaría, seguros o un reparto de herencia) acordamos antes el precio del informe.' },
   { q: '¿Compran las piezas directamente?', a: 'Sí. Somos compradores directos: si la pieza o el lote nos interesan, le hacemos una oferta por escrito y, si la acepta, pagamos al contado y nos encargamos de la retirada. Si prefiere vender por otra vía, la valoración sigue siendo suya.' },
-  { q: '¿Qué antigüedades compran?', a: 'Mobiliario de época, arte modernista, pintura, escultura, plata, porcelana, relojería, alfombras, espejos, lámparas y objetos de colección. En una herencia nos interesa el conjunto, también las piezas modestas que acompañan a las importantes.' },
+  { q: '¿Qué antigüedades compran?', a: 'Mobiliario de época, arte modernista, pintura, escultura, joyas antiguas, monedas y billetes de colección, pieles y abrigos de piel, porcelana, relojería, alfombras, espejos, lámparas y objetos de colección. En una herencia nos interesa el conjunto, también las piezas modestas que acompañan a las importantes.' },
   { q: '¿Puedo pedir una primera opinión solo con fotografías?', a: 'Sí. Envíenos fotografías de conjunto y de cada pieza con una referencia de tamaño y le damos una primera orientación. La visita a domicilio sirve para confirmar autenticidad, estado y valor.' },
   { q: '¿Trabajan fuera de Barcelona ciudad?', a: 'Sí, en toda Cataluña: Maresme, Costa Brava, Vallès, Sitges y Penedès, Girona, Tarragona y Lleida. Cuando hay un lote de cierta entidad, nos desplazamos sin coste.' },
 ];
@@ -59,7 +59,7 @@ function home() {
     <div class="hero__copy">
       <p class="eyebrow e1">Despacho independiente · ${esc(site.address.district)}, Barcelona</p>
       <h1 class="e2">Anticuarios y tasadores de arte en Barcelona: <em>compra directa</em> y valoración de herencias</h1>
-      <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, arte modernista, mobiliario de época y herencias completas en Barcelona y en toda Cataluña.</p>
+      <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, monedas y billetes de colección, abrigos de piel, joyas antiguas, arte modernista y herencias completas en Barcelona y toda Cataluña.</p>
       <div class="actions e4">${ctaMain()}${ctaPhotos()}</div>
       <p class="hero__fact e4">Visita y tasación gratuitas, sin compromiso de venta</p>
     </div>
@@ -85,7 +85,7 @@ function home() {
       </a>
       <a class="card" href="/especialidades/">
         <div class="photo">${img('reloj-dorado-pared', { alt: 'Reloj de pared sueco dorado con guirnaldas de laurel tallado', title: 'Peritaje y valoración de relojería y arte antiguo', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
-        <div class="card__body"><h3>Peritaje y valoración de arte</h3><p>Atribución, estado y valor de mercado de pintura, escultura, plata, relojería y objetos de colección.</p><span class="card__go">Ver especialidades ${icon('arrow', 18)}</span></div>
+        <div class="card__body"><h3>Peritaje y valoración de arte</h3><p>Atribución, estado y valor de mercado de pintura, escultura, joyas antiguas, monedas, pieles y objetos de colección.</p><span class="card__go">Ver especialidades ${icon('arrow', 18)}</span></div>
       </a>
     </div>
   </div>
@@ -93,14 +93,13 @@ function home() {
 
 <section class="section section--paper" id="especialidades" style="--h:2">
   <div class="wrap">
-    ${sectionHead('Especialidades', 'Del mueble de época <em>al arte modernista</em>', 'Conocemos el mercado catalán y el internacional de cada categoría y sabemos a quién interesa cada pieza.')}
+    ${sectionHead('Especialidades', 'Monedas, pieles, joyas <em>y arte de época</em>', 'Conocemos el mercado catalán y el internacional de cada categoría y sabemos a quién interesa cada pieza.')}
     <div class="mosaic">
-      <a class="tile tile--a" href="/especialidades/#modernismo">${img('puerta-vidriera-modernista', { alt: 'Puerta modernista con vidriera esmaltada y marco de estuco en Barcelona', title: 'Arte y vidrieras modernistas', sizes: '(max-width:760px) 100vw, 50vw' })}<span class="tile__body"><h3>Arte modernista catalán</h3><p>Vidrieras, mobiliario, cerámica y forja del Modernisme.</p></span></a>
-      <a class="tile tile--b" href="/especialidades/#relojeria">${img('reloj-bolsillo-sombra', { alt: 'Reloj de bolsillo de plata sobre musgo con luz fría', title: 'Relojería antigua y relojes de bolsillo', sizes: '(max-width:760px) 100vw, 50vw' })}<span class="tile__body"><h3>Relojería antigua</h3><p>Bolsillo, sobremesa, pared y carrillones.</p></span></a>
-      <a class="tile tile--c" href="/especialidades/#mobiliario">${img('salon-espejos', { alt: 'Salón señorial con espejo dorado, marcos tallados y mobiliario de época', title: 'Mobiliario y espejos de época', sizes: '(max-width:760px) 100vw, 33vw' })}<span class="tile__body"><h3>Mobiliario de época</h3><p>Aparadores, escritorios, vitrinas y espejos.</p></span></a>
-      <a class="tile tile--d" href="/especialidades/#porcelana">${img('porcelana-estanteria', { alt: 'Estantería con vajilla de porcelana y figuras antiguas', title: 'Porcelana, cerámica y vajillas antiguas', sizes: '(max-width:760px) 100vw, 33vw' })}<span class="tile__body"><h3>Porcelana y cerámica</h3><p>Vajillas, figuras y cerámica catalana.</p></span></a>
-      <a class="tile tile--e" href="/especialidades/#alfombras">${img('alfombra-persa', { alt: 'Alfombra persa antigua de campo marfil con motivos florales', title: 'Alfombras antiguas y tapices', sizes: '(max-width:760px) 100vw, 33vw' })}<span class="tile__body"><h3>Alfombras y tapices</h3><p>Persas, anatolias y manufacturas europeas.</p></span></a>
-      <a class="tile tile--f" href="/especialidades/#modernismo">${img('biombo-vidriera', { alt: 'Biombo con vidrieras amarillas de motivos florales', title: 'Biombos y vidrieras antiguas', sizes: '(max-width:760px) 100vw, 50vw' })}<span class="tile__body"><h3>Vidrieras y biombos</h3><p>Plomo, esmalte y vidrio soplado.</p></span></a>
+      <a class="tile tile--a" href="/monedas-billetes-coleccion-barcelona/">${img('monedas-bronce-vitrina', { alt: 'Monedas antiguas de bronce expuestas en una vitrina', title: 'Monedas y billetes de colección en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Monedas y billetes de colección</h3><p>Numismática, billetes españoles y extranjeros, álbumes y colecciones completas.</p></span></a>
+      <a class="tile tile--b" href="/abrigos-pieles-antiguos-barcelona/">${img('abrigos-piel-percha', { alt: 'Abrigos de piel de distintos tonos colgados en una percha', title: 'Compra de abrigos de piel y peletería antigua en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Pieles y abrigos de piel</h3><p>Visón, astracán, estolas y peletería de época.</p></span></a>
+      <a class="tile tile--c" href="/joyas-antiguas-barcelona/">${img('collar-joya-antigua', { alt: 'Collar antiguo de diseño Art Déco con piedras talladas', title: 'Compra de joyas antiguas en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Joyas antiguas</h3><p>Collares, broches y pulseras de época.</p></span></a>
+      <a class="tile tile--d" href="/especialidades/#modernismo">${img('puerta-vidriera-modernista', { alt: 'Puerta modernista con vidriera esmaltada y marco de estuco en Barcelona', title: 'Arte y vidrieras modernistas', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Arte modernista catalán</h3><p>Vidrieras, mobiliario, cerámica y forja.</p></span></a>
+      <a class="tile tile--e" href="/especialidades/#mobiliario">${img('salon-espejos', { alt: 'Salón señorial con espejo dorado, marcos tallados y mobiliario de época', title: 'Mobiliario y espejos de época', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Mobiliario de época</h3><p>Aparadores, escritorios, vitrinas y espejos.</p></span></a>
     </div>
     <div class="actions" style="justify-content:center">${button('/especialidades/', 'Ver todas las especialidades', 'ghost')}</div>
   </div>
@@ -156,7 +155,7 @@ ${tallyForm()}`;
     path: '/',
     title: 'Anticuarios y Tasadores de Arte en Barcelona | Casa Bellver',
     description:
-      'Anticuarios y tasadores en Barcelona: tasación gratuita a domicilio, compra directa de antigüedades, arte modernista y herencias en toda Cataluña.',
+      'Anticuarios y tasadores en Barcelona: tasación gratuita a domicilio y compra directa de antigüedades, monedas, pieles, joyas antiguas y herencias.',
     body,
     schema: [faqSchema(faqHome)],
     preloadImg: { key: 'salon-luminoso', w: 900, sizes: '(max-width:900px) 100vw, 50vw' },
@@ -173,7 +172,7 @@ function tasacion() {
 ${pageHero({
   eyebrow: 'Tasación a domicilio',
   h1: 'Tasación de antigüedades en Barcelona, <em>gratuita y a domicilio</em>',
-  lead: 'Peritos tasadores independientes: examinamos sus muebles, cuadros, plata, relojes y objetos de colección en su casa y le damos una valoración honesta, con o sin informe escrito.',
+  lead: 'Peritos tasadores independientes: examinamos sus muebles, cuadros, joyas, relojes, monedas, pieles y objetos de colección en su casa y le damos una valoración honesta, con o sin informe escrito.',
   image: img('aparador-tallado', { alt: 'Aparador de nogal tallado con reloj, ejemplo de mobiliario de época que tasamos a domicilio', title: 'Tasación de mobiliario de época a domicilio en Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Tasación de antigüedades' }],
 })}
@@ -242,9 +241,9 @@ ${tallyForm({ title: 'Solicite su <em>tasación gratuita</em> en Barcelona' })}`
     path,
     title: 'Tasación de Antigüedades Gratis en Barcelona | Casa Bellver',
     description:
-      'Tasación gratuita de antigüedades, muebles de época, pintura y plata a domicilio en Barcelona. Peritos independientes e informe pericial firmado si lo necesita.',
+      'Tasación gratuita a domicilio de antigüedades, joyas, monedas y pieles en Barcelona. Peritos independientes e informe pericial firmado si lo necesita.',
     body,
-    schema: [breadcrumbSchema(trail), serviceSchema('Tasación de antigüedades a domicilio en Barcelona', 'Tasación gratuita y peritaje de antigüedades, mobiliario, pintura, plata y objetos de colección a domicilio en Barcelona y Cataluña.', path), faqSchema(faqTasacion)],
+    schema: [breadcrumbSchema(trail), serviceSchema('Tasación de antigüedades a domicilio en Barcelona', 'Tasación gratuita y peritaje de antigüedades, mobiliario, pintura, joyas antiguas, monedas, pieles y objetos de colección a domicilio en Barcelona y Cataluña.', path), faqSchema(faqTasacion)],
     preloadImg: { key: 'aparador-tallado', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
   };
 }
@@ -271,7 +270,7 @@ ${pageHero({
       <h2>Un comprador directo <em>que da la cara</em></h2>
       <div class="prose">
         <p>Comprar un lote de herencia no es lo mismo que tasar una pieza suelta. Hay que ver el conjunto, separar lo importante de lo accesorio y entender qué quiere la familia. Por eso trabajamos con una sola persona de referencia, desde la primera visita hasta que la vivienda queda despejada.</p>
-        <p>Compramos <strong>mobiliario de época, arte, plata, relojería, porcelana, alfombras y objetos de colección</strong>, y nos hacemos cargo de la retirada, el embalaje y el transporte.</p>
+        <p>Compramos <strong>mobiliario de época, arte, joyas antiguas, monedas y billetes, pieles, relojería, porcelana, alfombras y objetos de colección</strong>, y nos hacemos cargo de la retirada, el embalaje y el transporte.</p>
       </div>
       <div class="actions" style="margin-top:4px">${ctaMain()}</div>
     </div>
@@ -336,18 +335,21 @@ function especialidades() {
   const path = '/especialidades/';
   const trail = [{ href: '/', label: 'Inicio' }, { href: path, label: 'Especialidades' }];
   const specs = [
+    { id: 'monedas', href: '/monedas-billetes-coleccion-barcelona/', key: 'monedas-expositor', h: 'Monedas y billetes de colección', p: 'Monedas romanas, medievales y modernas, medallas, pesetas y billetes españoles o extranjeros, sueltos o en álbum. Valoramos rareza, conservación, emisión y autenticidad.', chips: ['Numismática', 'Pesetas', 'Billetes', 'Medallas', 'Álbumes y colecciones'], alt: 'Expositor de monedas antiguas con decenas de piezas ordenadas por series' },
+    { id: 'pieles', href: '/abrigos-pieles-antiguos-barcelona/', key: 'abrigo-vison', h: 'Pieles y abrigos de piel', p: 'Abrigos, estolas, capas y chaquetas de peletería de época. Miramos la piel, la confección, la casa que lo hizo y el estado del forro para fijar un valor justo.', chips: ['Visón', 'Astracán', 'Estolas', 'Abrigos largos', 'Peletería de época'], alt: 'Abrigo de piel largo de tono miel colgado de una percha' },
+    { id: 'joyas', href: '/joyas-antiguas-barcelona/', key: 'brazalete-art-deco', h: 'Joyas antiguas', p: 'Collares, broches, pulseras y pendientes modernistas, Art Déco y de principios del siglo XX. Valoramos el diseño, la época, el taller y el estado del conjunto.', chips: ['Modernista', 'Art Déco', 'Broches', 'Collares', 'Pulseras'], alt: 'Brazalete Art Déco con piedras talladas de colores' },
     { id: 'mobiliario', key: 'espejo-aparador-caoba', h: 'Mobiliario de época y espejos', p: 'Aparadores, consolas, escritorios, vitrinas, sillería y espejos de los siglos XVIII al XX. Miramos la construcción, la madera, los herrajes y las restauraciones para distinguir lo original de lo reformado.', chips: ['Estilo isabelino', 'Alfonsino', 'Art Déco', 'Caoba y nogal', 'Marquetería'], alt: 'Espejo y aparador de caoba tallada con repisas de mármol en un salón de época' },
     { id: 'modernismo', key: 'puerta-vidriera-modernista', h: 'Arte y vidrieras modernistas', p: 'El Modernisme es el corazón del patrimonio decorativo catalán: vidrieras, mobiliario, forja, cerámica y objetos de la Barcelona de 1900. Conocemos a los talleres y a los coleccionistas que los buscan.', chips: ['Vidrieras', 'Mobiliario modernista', 'Forja', 'Azulejería', 'Cerámica'], alt: 'Puerta de vidriera modernista con esmaltes verdes y rojizos' },
     { id: 'relojeria', key: 'reloj-bolsillo-musgo', h: 'Relojería antigua', p: 'Relojes de bolsillo, sobremesa, pared y de caja alta. Valoramos la maquinaria, la marca, la caja y el estado de funcionamiento, que a menudo explican más del precio que la propia estética.', chips: ['Bolsillo', 'Sobremesa', 'Carrillón', 'Pared', 'Cronómetros'], alt: 'Reloj de bolsillo antiguo con tapa abierta sobre un fondo desenfocado' },
     { id: 'porcelana', key: 'porcelana-estanteria', h: 'Porcelana, cerámica y vajillas', p: 'Vajillas completas, figuras, jarrones y cerámica popular o de autor. Revisamos marcas de fábrica, sellos y fisuras; en porcelana, una pequeña reparación cambia el valor.', chips: ['Limoges', 'Cerámica de La Bisbal', 'Cerámica catalana', 'Figuras', 'Vajillas'], alt: 'Estantería de una tienda de antigüedades con vajilla y figuras de porcelana' },
     { id: 'alfombras', key: 'alfombra-persa', h: 'Alfombras y tapices', p: 'Alfombras persas, anatolias, caucásicas y tapices europeos. El tejido, los tintes y el estado del anudado deciden el valor: valoramos cada pieza al detalle.', chips: ['Persas', 'Anatolias', 'Caucásicas', 'Tapices'], alt: 'Alfombra persa antigua de campo marfil con decoración floral' },
-    { id: 'pintura', key: 'jarrones-art-nouveau', h: 'Pintura, plata y escultura', p: 'Óleos, acuarelas y grabados; plata de ley y objetos de orfebrería; bronces y esculturas. Atribución, firma, procedencia y estado de conservación son los cuatro ejes de cada informe.', chips: ['Óleo', 'Grabado', 'Plata de ley', 'Bronce', 'Escultura'], alt: 'Jarrones esmaltados de estilo Art Nouveau sobre un mantel bordado junto a sillones de época' },
+    { id: 'pintura', key: 'jarrones-art-nouveau', h: 'Pintura, orfebrería y escultura', p: 'Óleos, acuarelas y grabados; objetos de orfebrería y arte decorativo; bronces y esculturas. Atribución, firma, procedencia y estado de conservación son los cuatro ejes de cada informe.', chips: ['Óleo', 'Grabado', 'Orfebrería', 'Bronce', 'Escultura'], alt: 'Jarrones esmaltados de estilo Art Nouveau sobre un mantel bordado junto a sillones de época' },
   ];
   const body = `
 ${pageHero({
   eyebrow: 'Lo que valoramos y compramos',
   h1: 'Especialidades: <em>antigüedades, arte y objetos</em> de colección en Barcelona',
-  lead: 'Mobiliario, arte modernista, pintura, plata, escultura, relojería, porcelana y alfombras. Si tiene dudas sobre una pieza, envíenos fotografías.',
+  lead: 'Monedas y billetes de colección, pieles, joyas antiguas, arte modernista, mobiliario, pintura, relojería, porcelana y alfombras. Si tiene dudas sobre una pieza, envíenos fotografías.',
   image: img('escalera-modernista', { alt: 'Escalera modernista con barandilla de forja y techo decorado en el interior de una casa de Barcelona', title: 'Arte modernista en una escalera señorial de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Especialidades' }],
 })}
@@ -362,7 +364,7 @@ ${pageHero({
         <h2>${esc(s.h)}</h2>
         <p class="lead">${esc(s.p)}</p>
         <ul class="chips">${s.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-        ${button('#solicitar', 'Pedir valoración de esta pieza', 'text', 'arrow')}
+        ${s.href ? button(s.href, 'Ver cómo valoramos ' + s.h.toLowerCase(), 'text', 'arrow') : button('#solicitar', 'Pedir valoración de esta pieza', 'text', 'arrow')}
       </div>
     </article>`,
       )
@@ -376,7 +378,7 @@ ${tallyForm({ title: '¿Tiene una pieza <em>que valorar</em>?' })}`;
     path,
     title: 'Especialidades: Antigüedades y Arte Modernista | Casa Bellver',
     description:
-      'Valoramos y compramos mobiliario de época, arte modernista catalán, pintura, plata, relojería, porcelana y alfombras antiguas en Barcelona y Cataluña.',
+      'Valoramos y compramos monedas, billetes, pieles, joyas antiguas, mobiliario de época y arte modernista catalán en Barcelona y toda Cataluña.',
     body,
     schema: [breadcrumbSchema(trail)],
     preloadImg: { key: 'escalera-modernista', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
@@ -411,7 +413,7 @@ ${pageHero({
       <h2>Los barrios <em>donde más tasamos</em></h2>
       <p class="lead">Las casas señoriales del Eixample, de Sarrià-Sant Gervasi o de Pedralbes guardan buena parte del mejor mobiliario y arte de la ciudad. Conocemos esos pisos, esas escaleras y esas colecciones.</p>
     </div>
-    <ul class="zones">${bcn.map(([a, b]) => `<li>${esc(a)}<span>${esc(b)}</span></li>`).join('')}</ul>
+    <ul class="zones" aria-label="Barrios de Barcelona">${bcn.map(([a, b]) => `<li>${esc(a)}<span>${esc(b)}</span></li>`).join('')}</ul>
   </div>
 </section>
 
@@ -447,7 +449,7 @@ function guia() {
 ${pageHero({
   eyebrow: 'Guía práctica',
   h1: 'Cómo tasar una herencia <em>con antigüedades en Cataluña</em>',
-  lead: 'Los pasos que conviene seguir cuando una vivienda familiar contiene muebles, cuadros, plata o relojes: qué inventariar, a quién pedir una valoración y qué decisiones se toman en cada fase.',
+  lead: 'Los pasos que conviene seguir cuando una vivienda familiar contiene muebles, cuadros, joyas, monedas, abrigos de piel o relojes: qué inventariar, a quién pedir una valoración y qué decisiones se toman en cada fase.',
   image: img('silla-gaudi', { alt: 'Silla de madera de nogal con respaldo en forma de corazón diseñada para Casa Calvet', title: 'Mobiliario catalán de autor en una herencia', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Guía de tasación de herencias' }],
 })}
@@ -463,7 +465,7 @@ ${pageHero({
     </nav>
     <div class="prose">
       <h2 id="inventario">1. Inventariar sin tocar</h2>
-      <p>Antes de mover, limpiar o regalar nada, haga un recorrido completo por la vivienda con el móvil. Fotografíe cada estancia en conjunto y, después, cada pieza de interés: muebles, cuadros, alfombras, relojes, plata, porcelana, libros y cualquier objeto que parezca antiguo.</p>
+      <p>Antes de mover, limpiar o regalar nada, haga un recorrido completo por la vivienda con el móvil. Fotografíe cada estancia en conjunto y, después, cada pieza de interés: muebles, cuadros, alfombras, relojes, joyas, monedas y billetes, abrigos de piel, porcelana, libros y cualquier objeto que parezca antiguo.</p>
       <ul><li>Incluya detalles: marcas, firmas, sellos, etiquetas o numeración en la parte trasera.</li><li>Ponga una referencia de tamaño: una regla o un objeto conocido.</li><li>Anote lo que la familia sepa sobre cada pieza: quién la compró, cuándo, dónde.</li></ul>
       <div class="callout"><strong>No restaure ni limpie.</strong> Las pátinas, los barnices originales y hasta el polvo forman parte del valor de muchas antigüedades.</div>
 
@@ -479,7 +481,7 @@ ${pageHero({
       <p>Si hay varios herederos, deje por escrito qué se vende, a quién y a qué precio, con el acuerdo de todos los titulares. Para las cuestiones fiscales —el impuesto de sucesiones, la valoración de bienes o los plazos— consulte con su gestor, asesor o notario: nosotros aportamos la valoración técnica de los bienes, no el asesoramiento fiscal.</p>
 
       <h2 id="errores">5. Errores frecuentes</h2>
-      <ul><li>Vender «todo el lote» por un precio cerrado sin ver cada pieza valorada.</li><li>Tirar o regalar objetos que parecían viejos y tenían mercado: relojes, plata, libros, alfombras.</li><li>Limpiar, pulir o barnizar antes de la tasación.</li><li>Decidir con prisa: una herencia admite tiempo para valorar con calma.</li></ul>
+      <ul><li>Vender «todo el lote» por un precio cerrado sin ver cada pieza valorada.</li><li>Tirar o regalar objetos que parecían viejos y tenían mercado: relojes, joyas, monedas, billetes, abrigos de piel, libros, alfombras.</li><li>Limpiar, pulir o barnizar antes de la tasación.</li><li>Decidir con prisa: una herencia admite tiempo para valorar con calma.</li></ul>
       <div class="callout">¿Quiere que le ayudemos con el inventario o la valoración de una herencia? <a href="#solicitar">Solicite una visita gratuita</a> y le orientamos sin compromiso.</div>
     </div>
   </div>
@@ -644,4 +646,148 @@ function notFound() {
   return { path: '/404.html', file: '404.html', title: 'Página No Encontrada (404) | Anticuarios Casa Bellver', description: 'La página que busca no existe o ha cambiado de lugar. Vuelva al inicio de Casa Bellver, anticuarios y tasadores de arte en Barcelona y Cataluña.', body, noindex: true };
 }
 
-export const pages = [home(), tasacion(), herencias(), especialidades(), zonas(), guia(), despacho(), contacto(), creditos(), legal(), notFound()];
+
+/* ------------------------------------------------------------------ */
+/* Páginas de categoría                                                */
+/* ------------------------------------------------------------------ */
+function categoryPage(c) {
+  const trail = [{ href: '/', label: 'Inicio' }, { href: '/especialidades/', label: 'Especialidades' }, { href: c.path, label: c.crumb }];
+  const body = `
+${pageHero({
+  eyebrow: c.eyebrow,
+  h1: c.h1,
+  lead: c.lead,
+  image: img(c.hero.key, { alt: c.hero.alt, title: c.hero.title, sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  crumbs: [{ href: '/especialidades/', label: 'Especialidades' }, { href: c.path, label: c.crumb }],
+})}
+
+<section class="section section--paper">
+  <div class="wrap split">
+    <div class="split__copy">
+      <p class="eyebrow">${esc(c.split.eyebrow)}</p>
+      <h2>${c.split.h2}</h2>
+      <div class="prose">${c.split.prose.map((t) => `<p>${t}</p>`).join('')}</div>
+    </div>
+    <div class="split__media photo">${img(c.split.key, { alt: c.split.alt, title: c.split.title, sizes: '(max-width:900px) 100vw, 50vw' })}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split--flip">
+    <div class="split__copy">
+      <p class="eyebrow">Qué compramos</p>
+      <h2>${c.wants.h2}</h2>
+      <ul class="ticks">${c.wants.items.map((t) => `<li>${icon('check', 18)}<span>${esc(t)}</span></li>`).join('')}</ul>
+      <div class="actions" style="margin-top:6px">${ctaMain()}</div>
+    </div>
+    <div class="split__media photo">${img(c.second.key, { alt: c.second.alt, title: c.second.title, sizes: '(max-width:900px) 100vw, 50vw' })}</div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    ${sectionHead('Antes de la visita', c.stepsTitle)}
+    <ol class="steps">${c.steps.map(([h, t]) => `<li class="step"><h3>${esc(h)}</h3><p>${esc(t)}</p></li>`).join('')}</ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    ${sectionHead('Preguntas frecuentes', c.faqTitle, '', 'center')}
+    ${accordion(c.faq)}
+  </div>
+</section>
+
+${tallyForm({ title: c.formTitle })}`;
+  return {
+    path: c.path,
+    title: c.title,
+    description: c.description,
+    body,
+    schema: [breadcrumbSchema(trail), serviceSchema(c.serviceName, c.serviceDesc, c.path), faqSchema(c.faq)],
+    preloadImg: { key: c.hero.key, w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
+  };
+}
+
+const monedas = () => categoryPage({
+  path: '/monedas-billetes-coleccion-barcelona/', crumb: 'Monedas y billetes',
+  title: 'Monedas y Billetes de Colección en Barcelona | Casa Bellver',
+  description: 'Valoramos y compramos monedas antiguas, medallas y billetes de colección en Barcelona y Cataluña. Tasación gratuita a domicilio y oferta por escrito.',
+  eyebrow: 'Numismática y papel moneda',
+  h1: 'Compra de monedas y billetes de colección <em>en Barcelona</em>',
+  lead: 'Valoramos y compramos monedas antiguas, medallas y billetes de colección, desde una pieza suelta hasta colecciones completas y álbumes heredados. Tasación gratuita a domicilio.',
+  hero: { key: 'monedas-expositor', alt: 'Expositor con decenas de monedas antiguas ordenadas por series', title: 'Colección de monedas antiguas en un expositor' },
+  split: { eyebrow: 'Cómo se valora', h2: 'Una colección <em>se valora entera</em>', prose: [
+    'El valor de una moneda o un billete depende de su <strong>rareza</strong>, su <strong>estado de conservación</strong>, su emisión y su autenticidad. Revisamos cada pieza con lupa, la comparamos con catálogos y ventas recientes y le explicamos el porqué de cada cifra.',
+    'No las limpie: una limpieza casera puede reducir su valor de forma irreversible. Compramos colecciones completas, también cuando forman parte de una herencia.' ],
+    key: 'monedas-bronce-vitrina', alt: 'Monedas antiguas de bronce de distintos tamaños expuestas en una vitrina', title: 'Valoración de monedas antiguas de bronce' },
+  wants: { h2: 'Del <em>duro</em> al billete de álbum', items: ['Monedas romanas, medievales y modernas', 'Pesetas y billetes españoles de distintas emisiones', 'Billetes extranjeros y papel moneda histórico', 'Medallas, condecoraciones y fichas', 'Álbumes, colecciones y lotes completos'] },
+  second: { key: 'billete-antiguo-kronen', alt: 'Billete antiguo de veinte coronas austrohúngaras con retrato femenino', title: 'Billete de colección austrohúngaro de veinte coronas' },
+  stepsTitle: 'Cómo preparar <em>su colección</em>',
+  steps: [['No las limpie', 'El pulido o los productos químicos dañan la superficie y el valor.'], ['Guárdelas por separado', 'Cada pieza en su funda o sobre, sin roces entre ellas.'], ['Fotografíe anverso y reverso', 'Con luz natural y sin flash, una referencia de tamaño ayuda.'], ['Anote su origen', 'Dónde y cuándo se reunió la colección es parte de su historia.']],
+  faqTitle: 'Sobre <em>monedas y billetes</em>',
+  faq: [
+    { q: '¿Compran colecciones pequeñas o piezas sueltas?', a: 'Sí. Valoramos desde una pieza suelta hasta colecciones completas. Si algo no nos interesa, se lo decimos con claridad y, cuando es posible, le orientamos hacia el especialista adecuado.' },
+    { q: '¿Tengo que clasificar la colección antes de la visita?', a: 'No. Nosotros revisamos, ordenamos y catalogamos. Basta con que reúna las piezas y los álbumes en un mismo lugar y no las limpie.' },
+    { q: '¿Valoran billetes españoles y extranjeros?', a: 'Sí. Valoramos billetes españoles de distintas épocas y papel moneda extranjero, en cualquier estado de conservación, sueltos o en álbum.' },
+  ],
+  formTitle: 'Cuéntenos <em>su colección</em>, sin compromiso',
+  serviceName: 'Compra y tasación de monedas y billetes de colección en Barcelona',
+  serviceDesc: 'Valoración gratuita a domicilio y compra de monedas antiguas, medallas y billetes de colección en Barcelona y Cataluña.',
+});
+
+const pieles = () => categoryPage({
+  path: '/abrigos-pieles-antiguos-barcelona/', crumb: 'Pieles y abrigos de piel',
+  title: 'Compra de Abrigos de Piel en Barcelona | Casa Bellver',
+  description: 'Compramos y tasamos abrigos de piel vintage, estolas y peletería antigua en Barcelona y Cataluña. Visita gratuita a domicilio, trato discreto y pago al contado.',
+  eyebrow: 'Peletería de época',
+  h1: 'Compra y tasación de abrigos de piel <em>y pieles antiguas en Barcelona</em>',
+  lead: 'Valoramos y compramos abrigos de piel vintage, estolas, capas y peletería antigua. Tasación gratuita a domicilio, con total discreción y pago al contado.',
+  hero: { key: 'abrigos-piel-percha', alt: 'Abrigos de piel de varios tonos colgados en una percha', title: 'Abrigos de piel y peletería de época' },
+  split: { eyebrow: 'Cómo se valora', h2: 'Qué mira un <em>peletero</em> en cada abrigo', prose: [
+    'El valor de un abrigo de piel depende de la <strong>calidad de la piel</strong>, de su confección y de la casa que lo hizo, de la talla, del estado del forro y de la demanda actual. Los abrigos bien guardados, en armario ventilado, conservan mucho mejor su valor.',
+    'Para ciertas especies puede ser necesaria documentación de origen conforme a la normativa vigente; se lo explicamos durante la visita.' ],
+    key: 'abrigo-vison', alt: 'Abrigo de piel largo de tono miel colgado de una percha', title: 'Valoración de un abrigo de piel antiguo' },
+  wants: { h2: 'De la estola <em>al abrigo largo</em>', items: ['Abrigos largos y chaquetas de visón, astracán y otras pieles', 'Estolas, capas, cuellos y manguitos', 'Prendas de peleteros y casas de moda históricas', 'Abrigos heredados, con o sin etiqueta', 'Complementos de época que acompañan a la herencia'] },
+  second: { key: 'abrigos-piel-percha', alt: 'Abrigos de piel de distintos tonos en una percha', title: 'Vestuario de peletería para valorar' },
+  stepsTitle: 'Cómo preparar <em>sus prendas</em>',
+  steps: [['No lo lave ni lo trate', 'La piel es delicada: evite tintorerías y productos de limpieza.'], ['Guárdelo ventilado', 'En funda de tela transpirable, nunca de plástico.'], ['Fotografíe etiqueta y forro', 'La etiqueta de la casa y el estado del forro importan.'], ['Reúna lo que sepa', 'Quién lo llevó, cuándo y dónde se compró.']],
+  faqTitle: 'Sobre <em>abrigos de piel</em>',
+  faq: [
+    { q: '¿Compran abrigos de piel usados o muy antiguos?', a: 'Sí, valoramos prendas de peletería de distintas épocas. El estado de la piel y del forro y la confección determinan el interés; si una prenda no tiene mercado, se lo decimos con honestidad.' },
+    { q: '¿Necesito documentación para vender un abrigo de piel?', a: 'En muchos casos no, pero para ciertas especies puede exigirse documentación de origen conforme a la normativa vigente. Lo revisamos durante la visita y le indicamos qué hace falta.' },
+    { q: '¿Cómo debo guardar un abrigo de piel heredado?', a: 'En un armario fresco y ventilado, con funda de tela transpirable y sin plástico. Evite la humedad y el sol directo hasta que lo veamos.' },
+  ],
+  formTitle: 'Envíenos <em>fotografías de sus prendas</em>',
+  serviceName: 'Compra y tasación de abrigos de piel y peletería antigua en Barcelona',
+  serviceDesc: 'Valoración gratuita a domicilio y compra de abrigos de piel vintage, estolas y peletería antigua en Barcelona y Cataluña.',
+});
+
+const joyas = () => categoryPage({
+  path: '/joyas-antiguas-barcelona/', crumb: 'Joyas antiguas',
+  title: 'Compra de Joyas Antiguas en Barcelona | Casa Bellver',
+  description: 'Valoramos y compramos joyas antiguas, broches, collares y pulseras modernistas y Art Déco en Barcelona y Cataluña. Tasación gratuita a domicilio.',
+  eyebrow: 'Bijouterie y joyería de época',
+  h1: 'Compra y tasación de joyas antiguas <em>en Barcelona</em>',
+  lead: 'Valoramos y compramos joyas antiguas: collares, broches, pulseras, pendientes y conjuntos modernistas, Art Déco y de principios del siglo XX. Tasación gratuita a domicilio.',
+  hero: { key: 'collar-joya-antigua', alt: 'Collar antiguo de diseño Art Déco con piedras talladas', title: 'Collar de época de estilo Art Déco' },
+  split: { eyebrow: 'Cómo se valora', h2: 'El valor <em>está en el diseño</em>', prose: [
+    'Una joya antigua se valora por su <strong>época</strong>, su <strong>estilo</strong>, su taller o firma, su estado y su conjunto: el estuche original, los papeles o una fotografía familiar suman. Examinamos el diseño y la factura con lupa y le explicamos qué hace especial cada pieza.',
+    'Compramos piezas sueltas, joyeros completos y joyas de herencia, y también bisutería de autor y de casas históricas.' ],
+    key: 'brazalete-art-deco', alt: 'Brazalete Art Déco con piedras talladas de colores', title: 'Valoración de un brazalete Art Déco' },
+  wants: { h2: 'Del broche <em>al joyero completo</em>', items: ['Joyería modernista y Art Déco', 'Broches, collares, pulseras y pendientes', 'Conjuntos y estuches originales', 'Bisutería de autor y de casas históricas', 'Joyeros y herencias completas'] },
+  second: { key: 'broche-perlas', alt: 'Broche antiguo de diseño floral con perlas y piedras', title: 'Broche de época con perlas' },
+  stepsTitle: 'Cómo preparar <em>sus joyas</em>',
+  steps: [['No las limpie', 'Evite pulidos y productos: pueden dañar los engastes y la pátina.'], ['Guárdelas por separado', 'Cada pieza en su bolsita o estuche, sin roces.'], ['Conserve estuches y papeles', 'El estuche original y los certificados suman valor.'], ['Fotografíe con luz natural', 'Una foto de conjunto y otra de cada pieza, sin flash.']],
+  faqTitle: 'Sobre <em>joyas antiguas</em>',
+  faq: [
+    { q: '¿Valoran joyas sin marcas ni firma?', a: 'Sí. Muchas joyas antiguas no tienen marcas legibles; se valoran por su diseño, su época y su factura, y por el conjunto al que pertenecen.' },
+    { q: '¿Compran piezas sueltas o solo joyeros completos?', a: 'Ambas cosas. Valoramos desde un broche hasta el joyero completo de una herencia y le damos una oferta clara por escrito.' },
+    { q: '¿Tasan también bisutería antigua?', a: 'Sí. La bisutería de autor y de casas históricas tiene su propio mercado entre coleccionistas, y la valoramos igual que el resto de joyas.' },
+  ],
+  formTitle: 'Envíenos <em>fotografías de sus joyas</em>',
+  serviceName: 'Compra y tasación de joyas antiguas en Barcelona',
+  serviceDesc: 'Valoración gratuita a domicilio y compra de joyas antiguas, broches, collares y pulseras en Barcelona y Cataluña.',
+});
+
+export const pages = [home(), tasacion(), herencias(), especialidades(), monedas(), pieles(), joyas(), zonas(), guia(), despacho(), contacto(), creditos(), legal(), notFound()];

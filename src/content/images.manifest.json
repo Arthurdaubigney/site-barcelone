@@ -37,15 +37,6 @@
    1280
   ]
  },
- "pendula-bronce": {
-  "w": 1280,
-  "h": 1707,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
  "escalera-modernista": {
   "w": 1280,
   "h": 1707,
@@ -58,33 +49,6 @@
  "puerta-vidriera-modernista": {
   "w": 1280,
   "h": 1924,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "portal-modernista-comalat": {
-  "w": 1280,
-  "h": 1707,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "portada-casa-lactancia": {
-  "w": 1280,
-  "h": 2036,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "biombo-vidriera": {
-  "w": 1280,
-  "h": 1337,
   "widths": [
    480,
    900,
@@ -111,25 +75,6 @@
    1920
   ]
  },
- "reloj-bolsillo-sombra": {
-  "w": 1280,
-  "h": 1280,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "maquinaria-reloj-oro": {
-  "w": 1920,
-  "h": 1460,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
  "alfombra-persa": {
   "w": 1280,
   "h": 1603,
@@ -137,16 +82,6 @@
    480,
    900,
    1280
-  ]
- },
- "fachada-ceramica": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
   ]
  },
  "puerta-casa-calvet": {
@@ -162,15 +97,6 @@
  "silla-gaudi": {
   "w": 1280,
   "h": 1920,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "fachada-calvet": {
-  "w": 1280,
-  "h": 1707,
   "widths": [
    480,
    900,
@@ -242,6 +168,84 @@
    480,
    900,
    1280
+  ]
+ },
+ "monedas-bronce-vitrina": {
+  "w": 1920,
+  "h": 1074,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
+  ]
+ },
+ "monedas-expositor": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
+  ]
+ },
+ "billete-antiguo-kronen": {
+  "w": 1920,
+  "h": 1145,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
+  ]
+ },
+ "abrigos-piel-percha": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
+  ]
+ },
+ "abrigo-vison": {
+  "w": 1280,
+  "h": 2075,
+  "widths": [
+   480,
+   900,
+   1280
+  ]
+ },
+ "collar-joya-antigua": {
+  "w": 1280,
+  "h": 1707,
+  "widths": [
+   480,
+   900,
+   1280
+  ]
+ },
+ "brazalete-art-deco": {
+  "w": 1920,
+  "h": 1485,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
+  ]
+ },
+ "broche-perlas": {
+  "w": 1920,
+  "h": 1042,
+  "widths": [
+   480,
+   900,
+   1440,
+   1920
   ]
  }
 }

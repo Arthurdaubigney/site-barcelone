@@ -27,7 +27,7 @@ export function businessSchema() {
     geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
     knowsAbout: [
       'Tasación de antigüedades', 'Peritaje de obras de arte', 'Mobiliario de época', 'Arte modernista catalán',
-      'Relojería antigua', 'Plata y porcelana', 'Valoración de herencias',
+      'Relojería antigua', 'Monedas y billetes de colección', 'Peletería y abrigos de piel', 'Joyas antiguas', 'Porcelana y cerámica', 'Valoración de herencias',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -98,6 +98,9 @@ function footer() {
         <li><a href="/tasacion-antiguedades-barcelona/">Tasación a domicilio</a></li>
         <li><a href="/compra-herencias-cataluna/">Compra de herencias</a></li>
         <li><a href="/especialidades/">Especialidades</a></li>
+        <li><a href="/monedas-billetes-coleccion-barcelona/">Monedas y billetes</a></li>
+        <li><a href="/abrigos-pieles-antiguos-barcelona/">Pieles y abrigos de piel</a></li>
+        <li><a href="/joyas-antiguas-barcelona/">Joyas antiguas</a></li>
         <li><a href="/guia-tasacion-herencias/">Guía de herencias</a></li>
         <li><a href="/despacho/">Sobre el despacho</a></li>
       </ul>
