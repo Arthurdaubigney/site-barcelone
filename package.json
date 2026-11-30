@@ -1,0 +1,16 @@
+{
+  "name": "casa-bellver-antiguedades",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio escaparate estático de Casa Bellver, anticuarios y tasadores de arte en Barcelona.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "node src/serve.mjs",
+    "check": "node src/build.mjs --check"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.0.0",
+    "@fontsource-variable/hanken-grotesk": "^5.0.0"
+  }
+}
