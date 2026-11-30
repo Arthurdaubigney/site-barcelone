@@ -68,12 +68,12 @@ function home() {
 </section>
 
 <section class="statement" aria-label="Nuestra manera de trabajar">
-  <div class="wrap"><p>${stHtml}</p></div>
+  <div class="wrap"><p>${stHtml}</p><div class="statement__photo photo">${img('tienda-viajes-antiguos', { alt: 'Gabinete de curiosidades de un anticuario con objetos de viaje, instrumentos y lámparas sobre un fondo azul', title: 'Objetos de colección y antigüedades en un despacho de anticuario', sizes: '(max-width:640px) 100vw, 1240px' })}</div></div>
 </section>
 
 <section class="section" id="servicios">
   <div class="wrap">
-    ${sectionHead('Qué hacemos', 'Tres maneras de ayudarle <em>con sus antigüedades</em>', 'Un solo despacho para valorar, comprar y certificar, con una persona de referencia desde la primera llamada hasta la entrega.')}
+    ${sectionHead('Qué hacemos', 'Tres maneras de ayudarle <em>con sus antigüedades</em>')}
     <div class="cards">
       <a class="card" href="/tasacion-antiguedades-barcelona/">
         <div class="photo">${img('aparador-tallado', { alt: 'Aparador de nogal tallado de finales del siglo XIX con reloj en la cimera', title: 'Tasación de mobiliario antiguo en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
@@ -91,7 +91,7 @@ function home() {
   </div>
 </section>
 
-<section class="section section--paper" id="especialidades">
+<section class="section section--paper" id="especialidades" style="--h:2">
   <div class="wrap">
     ${sectionHead('Especialidades', 'Del mueble de época <em>al arte modernista</em>', 'Conocemos el mercado catalán y el internacional de cada categoría y sabemos a quién interesa cada pieza.')}
     <div class="mosaic">
