@@ -138,7 +138,7 @@ function home() {
       <ul class="chips" aria-label="Zonas de trabajo">${['L\'Eixample', 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Sitges', 'Girona', 'Tarragona', 'Lleida', 'Aragón', 'Comunidad Valenciana', 'País Vasco', 'Navarra', 'La Rioja', 'Cantabria'].map((z) => `<li>${esc(z)}</li>`).join('')}</ul>
       <div class="actions" style="margin-top:6px">${button('/zonas/', 'Ver todas las zonas', 'ghost', 'pin')}</div>
     </div>
-    <div class="split__media photo">${img('tejados-eixample', { alt: 'Vista de Barcelona al atardecer con la Sagrada Família y la sierra de Collserola al fondo', title: 'Tasación de antigüedades en Barcelona y su área', sizes: '(max-width:900px) 100vw, 50vw' })}</div>
+    <div class="split__media photo">${img('tejados-eixample', { alt: 'Vista de Barcelona desde el Park Güell, con una torre de trencadís de Gaudí en primer plano y el mar al fondo', title: 'Tasación de antigüedades en Barcelona y su área', sizes: '(max-width:900px) 100vw, 50vw' })}</div>
   </div>
 </section>
 
@@ -407,7 +407,7 @@ ${pageHero({
   eyebrow: 'Cobertura en toda España',
   h1: 'Tasadores y anticuarios <em>en Barcelona, Cataluña y toda España</em>',
   lead: 'Visitamos domicilios en Barcelona y Cataluña, y nos desplazamos a Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y al resto de España.',
-  image: img('tejados-eixample', { alt: 'Vista de Barcelona al atardecer con la Sagrada Família y la sierra de Collserola al fondo', title: 'Tasación de antigüedades en los barrios de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  image: img('tejados-eixample', { alt: 'Vista de Barcelona desde el Park Güell, con una torre de trencadís de Gaudí en primer plano y el mar al fondo', title: 'Tasación de antigüedades en los barrios de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Zonas' }],
 })}
 
