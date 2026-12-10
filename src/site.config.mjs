@@ -2,19 +2,19 @@
 // poner el sitio en producción (dominio, formulario Tally, contacto).
 
 export const site = {
-  name: 'Casa Bellver',
-  legalLine: 'Casa Bellver · Anticuarios a domicilio',
+  name: 'Casa Memoria',
+  legalLine: 'Casa Memoria · Anticuarios a domicilio',
   tagline: 'Anticuarios a domicilio en Barcelona y toda España',
   lang: 'es',
   locale: 'es_ES',
 
   // ⚠️ Sustituir por el dominio definitivo antes de publicar.
-  url: 'https://www.casabellver.example',
+  url: 'https://www.casamemoria.example',
 
   // ⚠️ Formulario Tally: pegar aquí el ID (la parte final de https://tally.so/r/XXXXXX).
   // Mientras valga 'REEMPLAZAR_FORM_ID' se muestra un marcador elegante.
   tallyFormId: 'q5RXL7',
-  // En Tally (Settings → Redirect on completion) poner: {url}/gracias/  → p. ej. https://www.casabellver.example/gracias/
+  // En Tally (Settings → Redirect on completion) poner: {url}/gracias/  → p. ej. https://www.casamemoria.example/gracias/
 
   // Titular real del sitio (única dirección). No existe local en España:
   // los anticuarios se desplazan a domicilio.

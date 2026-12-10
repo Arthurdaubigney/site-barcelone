@@ -153,7 +153,7 @@ ${tallyForm()}`;
 
   return {
     path: '/',
-    title: 'Anticuarios a Domicilio en Barcelona y España | Casa Bellver',
+    title: 'Anticuarios a Domicilio en Barcelona y España | Casa Memoria',
     description:
       'Anticuarios a domicilio en Barcelona y toda España: tasación gratuita en su casa y compra de antigüedades, monedas, pieles, joyas y herencias.',
     body,
@@ -239,7 +239,7 @@ ${tallyForm({ title: 'Solicite su <em>tasación gratuita</em> en Barcelona' })}`
 
   return {
     path,
-    title: 'Tasación de Antigüedades Gratis en Barcelona | Casa Bellver',
+    title: 'Tasación de Antigüedades Gratis en Barcelona | Casa Memoria',
     description:
       'Tasación gratuita a domicilio de antigüedades, joyas, monedas y pieles en Barcelona. Tasadores independientes e informe de tasación firmado si lo necesita.',
     body,
@@ -319,7 +319,7 @@ ${tallyForm({ title: 'Cuéntenos <em>su herencia</em>, sin compromiso' })}`;
 
   return {
     path,
-    title: 'Compra de Herencias y Antigüedades en Cataluña | Casa Bellver',
+    title: 'Compra de Herencias y Antigüedades en Cataluña | Casa Memoria',
     description:
       'Compramos herencias y lotes de antigüedades en Barcelona, Cataluña y toda España: valoración por escrito, pago por transferencia y retirada incluida.',
     body,
@@ -376,7 +376,7 @@ ${tallyForm({ title: '¿Tiene una pieza <em>que valorar</em>?' })}`;
 
   return {
     path,
-    title: 'Especialidades: Antigüedades y Arte Modernista | Casa Bellver',
+    title: 'Especialidades: Antigüedades y Arte Modernista | Casa Memoria',
     description:
       'Valoramos y compramos monedas, billetes, pieles, joyas antiguas, mobiliario de época y arte modernista catalán en Barcelona y toda Cataluña.',
     body,
@@ -444,7 +444,7 @@ ${tallyForm({ title: 'Dígannos <em>dónde está</em> la pieza o la herencia' })
 
   return {
     path,
-    title: 'Tasación de Antigüedades en Cataluña y España | Casa Bellver',
+    title: 'Tasación de Antigüedades en Cataluña y España | Casa Memoria',
     description:
       'Tasadores de antigüedades en Barcelona y Cataluña, con desplazamiento a Aragón, Valencia, País Vasco, Navarra, La Rioja, Cantabria y toda España.',
     body,
@@ -512,11 +512,11 @@ ${tallyForm({ title: '¿Necesita ayuda <em>con una herencia</em>?' })}`;
     author: { '@id': abs('/#negocio') },
     publisher: { '@id': abs('/#negocio') },
     mainEntityOfPage: abs(path),
-    image: abs('/img/og-casa-bellver.jpg'),
+    image: abs('/img/og-casa-memoria.jpg'),
   };
   return {
     path,
-    title: 'Guía: Cómo Tasar una Herencia con Antigüedades | Casa Bellver',
+    title: 'Guía: Cómo Tasar una Herencia con Antigüedades | Casa Memoria',
     description:
       'Guía práctica para tasar una herencia con antigüedades en Cataluña: inventario, valoración de tasación, venta y reparto, con los errores más habituales.',
     body,
@@ -534,7 +534,7 @@ function despacho() {
   const trail = [{ href: '/', label: 'Inicio' }, { href: path, label: 'Quiénes somos' }];
   const body = `
 ${pageHero({
-  eyebrow: 'Sobre Casa Bellver',
+  eyebrow: 'Sobre Casa Memoria',
   h1: 'Quiénes somos: <em>anticuarios independientes</em> en Barcelona y toda España',
   lead: 'Somos anticuarios independientes y nos desplazamos por Barcelona y toda España: sin intermediarios, sin local ni escaparates y con una persona de referencia para cada cliente.',
   image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa inglés de caoba con esfera de latón y remate de bronce', title: 'Relojería antigua de sobremesa en caja de caoba', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
@@ -547,7 +547,7 @@ ${pageHero({
       <p class="eyebrow">Nuestra manera de trabajar</p>
       <h2>Rigor de tasador, <em>trato cercano y personal</em></h2>
       <div class="prose">
-        <p>Casa Bellver nace de una idea sencilla: quien tiene antigüedades en casa merece un interlocutor serio, que no tenga prisa y que sepa explicar cada cifra. Valoramos, compramos y, si lo prefiere, le orientamos hacia otra vía de venta.</p>
+        <p>Casa Memoria nace de una idea sencilla: quien tiene antigüedades en casa merece un interlocutor serio, que no tenga prisa y que sepa explicar cada cifra. Valoramos, compramos y, si lo prefiere, le orientamos hacia otra vía de venta.</p>
         <p>Trabajamos con tres principios: <strong>honestidad</strong> en la valoración, <strong>claridad</strong> en la oferta y <strong>discreción</strong> con todo lo que vemos en su casa.</p>
       </div>
     </div>
@@ -573,9 +573,9 @@ ${tallyForm({ title: 'Hablemos <em>de sus piezas</em>' })}`;
 
   return {
     path,
-    title: 'Quiénes Somos: Anticuarios Independientes | Casa Bellver',
+    title: 'Quiénes Somos: Anticuarios Independientes | Casa Memoria',
     description:
-      'Conozca Casa Bellver: anticuarios independientes que se desplazan por Barcelona y toda España para tasar y comprar, con honestidad, claridad y discreción.',
+      'Conozca Casa Memoria: anticuarios independientes que se desplazan por Barcelona y toda España para tasar y comprar, con honestidad, claridad y discreción.',
     body,
     schema: [breadcrumbSchema(trail)],
     preloadImg: { key: 'reloj-sobremesa-tallado', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
@@ -602,11 +602,11 @@ function contacto() {
 ${tallyForm({ title: 'Escríbanos o <em>envíenos fotografías</em>', lead: 'Un solo formulario para todo: tasación de una pieza, valoración de una herencia o compra de un lote. Adjunte fotografías si puede.', height: 820 })}`;
   return {
     path,
-    title: 'Contacto y Tasación Gratuita en Barcelona | Casa Bellver',
+    title: 'Contacto y Tasación Gratuita en Barcelona | Casa Memoria',
     description:
       'Solicite una visita y tasación gratuita de antigüedades en Barcelona y Cataluña. Envíe fotografías de sus piezas y reciba una primera orientación.',
     body,
-    schema: [breadcrumbSchema(trail), { '@context': 'https://schema.org', '@type': 'ContactPage', url: abs(path), name: 'Contacto — Casa Bellver', isPartOf: { '@id': abs('/#web') } }],
+    schema: [breadcrumbSchema(trail), { '@context': 'https://schema.org', '@type': 'ContactPage', url: abs(path), name: 'Contacto — Casa Memoria', isPartOf: { '@id': abs('/#web') } }],
   };
 }
 
@@ -625,7 +625,7 @@ function creditos() {
     <div class="credits-wrap"><table class="credits"><thead><tr><th scope="col">Archivo</th><th scope="col">Autoría</th><th scope="col">Licencia</th></tr></thead><tbody>${rows}</tbody></table></div>
   </div>
 </section>`;
-  return { path, title: 'Créditos Fotográficos y Licencias de Imágenes | Casa Bellver', description: 'Autoría y licencias de las fotografías de Wikimedia Commons utilizadas en el sitio web de Casa Bellver, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
+  return { path, title: 'Créditos Fotográficos y Licencias de Imágenes | Casa Memoria', description: 'Autoría y licencias de las fotografías de Wikimedia Commons utilizadas en el sitio web de Casa Memoria, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
 }
 
 function legal() {
@@ -646,7 +646,7 @@ function legal() {
       <li><strong>Correo electrónico:</strong> <a href="mailto:${esc(site.owner.email)}">${esc(site.owner.email)}</a></li>
       <li><strong>Alojamiento web:</strong> ${esc(site.owner.host)}</li>
     </ul>
-    <p>Esta es la única dirección asociada al sitio. Casa Bellver no dispone de local ni oficina abierta al público en España: la actividad se presta mediante visitas a domicilio previamente concertadas.</p>
+    <p>Esta es la única dirección asociada al sitio. Casa Memoria no dispone de local ni oficina abierta al público en España: la actividad se presta mediante visitas a domicilio previamente concertadas.</p>
     <h2>Privacidad</h2>
     <p>Los datos que usted facilite mediante el formulario de contacto se utilizarán exclusivamente para responder a su solicitud de tasación o compra. El formulario está gestionado por Tally (tally.so). No cedemos sus datos a terceros ni los usamos con fines publicitarios.</p>
     <h2>Cookies</h2>
@@ -655,7 +655,7 @@ function legal() {
     <p>Los textos y el diseño son propiedad del titular. Las fotografías proceden de Wikimedia Commons con licencias libres; consulte los <a href="/creditos-fotograficos/">créditos fotográficos</a>.</p>
   </div></div>
 </section>`;
-  return { path, title: 'Aviso Legal, Privacidad y Cookies del Sitio | Casa Bellver', description: 'Aviso legal, política de privacidad y uso de cookies del sitio web de Casa Bellver, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
+  return { path, title: 'Aviso Legal, Privacidad y Cookies del Sitio | Casa Memoria', description: 'Aviso legal, política de privacidad y uso de cookies del sitio web de Casa Memoria, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
 }
 
 function notFound() {
@@ -668,7 +668,7 @@ function notFound() {
     <div class="actions">${button('/', 'Volver al inicio', 'primary')}${button('/especialidades/', 'Ver especialidades', 'ghost')}</div>
   </div>
 </section>`;
-  return { path: '/404.html', file: '404.html', title: 'Página No Encontrada (404) | Anticuarios Casa Bellver', description: 'La página que busca no existe o ha cambiado de lugar. Vuelva al inicio de Casa Bellver, anticuarios y tasadores de arte en Barcelona y Cataluña.', body, noindex: true };
+  return { path: '/404.html', file: '404.html', title: 'Página No Encontrada (404) | Anticuarios Casa Memoria', description: 'La página que busca no existe o ha cambiado de lugar. Vuelva al inicio de Casa Memoria, anticuarios y tasadores de arte en Barcelona y Cataluña.', body, noindex: true };
 }
 
 
@@ -736,7 +736,7 @@ ${tallyForm({ title: c.formTitle })}`;
 
 const monedas = () => categoryPage({
   path: '/monedas-billetes-coleccion-barcelona/', crumb: 'Monedas y billetes',
-  title: 'Monedas y Billetes de Colección en Barcelona | Casa Bellver',
+  title: 'Monedas y Billetes de Colección en Barcelona | Casa Memoria',
   description: 'Valoramos y compramos monedas antiguas, medallas y billetes de colección en Barcelona y Cataluña. Tasación gratuita a domicilio y oferta por escrito.',
   eyebrow: 'Numismática y papel moneda',
   h1: 'Compra de monedas y billetes de colección <em>en Barcelona</em>',
@@ -763,7 +763,7 @@ const monedas = () => categoryPage({
 
 const pieles = () => categoryPage({
   path: '/abrigos-pieles-antiguos-barcelona/', crumb: 'Pieles y abrigos de piel',
-  title: 'Compra de Abrigos de Piel en Barcelona | Casa Bellver',
+  title: 'Compra de Abrigos de Piel en Barcelona | Casa Memoria',
   description: 'Compramos y tasamos abrigos de piel vintage y peletería antigua en Barcelona y Cataluña. Visita gratuita a domicilio y pago por transferencia.',
   eyebrow: 'Peletería de época',
   h1: 'Compra y tasación de abrigos de piel <em>y pieles antiguas en Barcelona</em>',
@@ -790,7 +790,7 @@ const pieles = () => categoryPage({
 
 const joyas = () => categoryPage({
   path: '/joyas-antiguas-barcelona/', crumb: 'Joyas antiguas',
-  title: 'Compra de Joyas Antiguas en Barcelona | Casa Bellver',
+  title: 'Compra de Joyas Antiguas en Barcelona | Casa Memoria',
   description: 'Valoramos y compramos joyas antiguas, broches, collares y pulseras modernistas y Art Déco en Barcelona y Cataluña. Tasación gratuita a domicilio.',
   eyebrow: 'Bijouterie y joyería de época',
   h1: 'Compra y tasación de joyas antiguas <em>en Barcelona</em>',
@@ -841,7 +841,7 @@ function gracias() {
 </section>`;
   return {
     path: '/gracias/',
-    title: 'Solicitud Recibida: Gracias por Escribirnos | Casa Bellver',
+    title: 'Solicitud Recibida: Gracias por Escribirnos | Casa Memoria',
     description: 'Hemos recibido su solicitud de visita y tasación. No hace falta enviarla de nuevo: nos pondremos en contacto con usted lo antes posible.',
     body,
     noindex: true,

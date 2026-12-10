@@ -1,4 +1,4 @@
-/* Casa Bellver — comportamiento mínimo (sin dependencias). */
+/* Casa Memoria — comportamiento mínimo (sin dependencias). */
 (function () {
   'use strict';
   var doc = document;

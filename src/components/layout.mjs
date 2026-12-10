@@ -13,7 +13,7 @@ export function businessSchema() {
     url: abs('/'),
     description:
       'Anticuarios a domicilio en Barcelona y toda España: tasación gratuita en su casa, compra directa de antigüedades y lotes de herencias con pago por transferencia.',
-    image: abs('/img/og-casa-bellver.jpg'),
+    image: abs('/img/og-casa-memoria.jpg'),
     logo: abs('/favicon.svg'),
     ...(site.email ? { email: site.email } : {}),
     ...(site.phone ? { telephone: site.phone } : {}),
@@ -70,7 +70,7 @@ function header(path) {
 <header class="header" id="top">
   <div class="wrap header__bar">
     <a class="brand" href="/" aria-label="${esc(site.name)} — inicio">
-      <svg class="brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 28V12h8.2c3.4 0 5.3 1.7 5.3 4.3 0 1.9-1.1 3.2-2.9 3.8 2.4.5 3.9 2 3.9 4.3 0 3-2.3 3.6-5.9 3.6H12Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      <svg class="brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M11.5 28V12.5l8.5 10 8.5-10V28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
       <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios · Barcelona y toda España</span></span>
     </a>
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
@@ -133,7 +133,7 @@ function footer(path) {
 </footer>`;
 }
 
-export function page({ path, title, description, body, schema = [], ogImage = '/img/og-casa-bellver.jpg', preloadImg, type = 'website', noindex = false }) {
+export function page({ path, title, description, body, schema = [], ogImage = '/img/og-casa-memoria.jpg', preloadImg, type = 'website', noindex = false }) {
   const url = abs(path);
   const graph = [businessSchema(), websiteSchema(), ...schema];
   const ld = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g)}</script>`).join('\n');

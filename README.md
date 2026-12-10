@@ -1,4 +1,4 @@
-# Casa Bellver — Anticuarios y Tasadores de Arte (Barcelona)
+# Casa Memoria — Anticuarios y Tasadores de Arte (Barcelona)
 
 Sitio escaparate estático, sin dependencias en el cliente, pensado para SEO local (Barcelona y Cataluña) y velocidad.
 

@@ -1,8 +1,8 @@
 {
-  "name": "casa-bellver-antiguedades",
+  "name": "casa-memoria-antiguedades",
   "version": "1.0.0",
   "private": true,
-  "description": "Sitio escaparate estático de Casa Bellver, anticuarios y tasadores de arte en Barcelona.",
+  "description": "Sitio escaparate estático de Casa Memoria, anticuarios y tasadores de arte en Barcelona.",
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
