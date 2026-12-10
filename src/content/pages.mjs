@@ -804,4 +804,37 @@ const joyas = () => categoryPage({
   serviceDesc: 'Valoración gratuita a domicilio y compra de joyas antiguas, broches, collares y pulseras en Barcelona y Cataluña.',
 });
 
-export const pages = [home(), tasacion(), herencias(), especialidades(), monedas(), pieles(), joyas(), zonas(), guia(), despacho(), contacto(), creditos(), legal(), notFound()];
+
+/* ------------------------------------------------------------------ */
+/* Gracias: destino de la redirección de Tally al enviar el formulario  */
+/* ------------------------------------------------------------------ */
+function gracias() {
+  const body = `
+<section class="thanks" data-enter>
+  <div class="wrap thanks__wrap">
+    <span class="thanks__seal e1" aria-hidden="true">${icon('check', 34)}</span>
+    <p class="eyebrow e1">Solicitud enviada</p>
+    <h1 class="e2">Hemos recibido <em>su solicitud</em></h1>
+    <p class="lead e3">Gracias por escribirnos. Su solicitud ya está en nuestras manos y nos pondremos en contacto con usted <strong>lo antes posible</strong>.</p>
+    <div class="callout thanks__note e3">
+      <p><strong>No hace falta que la envíe de nuevo.</strong> Enviar varias solicitudes puede hacer que nuestras respuestas acaben en la carpeta de spam. Nosotros nos encargamos de contactarle.</p>
+    </div>
+    <ol class="thanks__steps e4">
+      <li><span>1</span><p><strong>Revisamos su solicitud</strong> y las fotografías que haya adjuntado.</p></li>
+      <li><span>2</span><p><strong>Le contactamos</strong> por el medio que nos haya indicado.</p></li>
+      <li><span>3</span><p><strong>Concertamos la visita</strong> y la tasación gratuita, si procede.</p></li>
+    </ol>
+    <p class="thanks__tip e4">Mientras tanto, revise de vez en cuando su carpeta de correo no deseado, por si nuestra respuesta llegara allí.</p>
+    <div class="actions e4">${button('/', 'Volver al inicio', 'primary')}${button('/especialidades/', 'Ver especialidades', 'ghost')}</div>
+  </div>
+</section>`;
+  return {
+    path: '/gracias/',
+    title: 'Solicitud Recibida: Gracias por Escribirnos | Casa Bellver',
+    description: 'Hemos recibido su solicitud de visita y tasación. No hace falta enviarla de nuevo: nos pondremos en contacto con usted lo antes posible.',
+    body,
+    noindex: true,
+  };
+}
+
+export const pages = [home(), tasacion(), herencias(), especialidades(), monedas(), pieles(), joyas(), zonas(), guia(), despacho(), contacto(), creditos(), legal(), gracias(), notFound()];

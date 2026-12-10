@@ -14,6 +14,7 @@ export const site = {
   // ⚠️ Formulario Tally: pegar aquí el ID (la parte final de https://tally.so/r/XXXXXX).
   // Mientras valga 'REEMPLAZAR_FORM_ID' se muestra un marcador elegante.
   tallyFormId: 'REEMPLAZAR_FORM_ID',
+  // En Tally (Settings → Redirect on completion) poner: {url}/gracias/  → p. ej. https://www.casabellver.example/gracias/
 
   // Dirección pública: solo barrio y ciudad, sin número ni código postal.
   address: {

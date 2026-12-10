@@ -74,17 +74,17 @@ function header(path) {
       <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios · Tasadores · Barcelona</span></span>
     </a>
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
-    <a class="btn btn--primary btn--sm header__cta" href="#solicitar"><span>Tasación gratuita</span></a>
+    ${path === '/gracias/' ? '' : '<a class="btn btn--primary btn--sm header__cta" href="#solicitar"><span>Tasación gratuita</span></a>'}
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú"><span></span><span></span></button>
   </div>
   <div class="menu" id="menu" hidden>
     <nav aria-label="Menú móvil"><ul>${links}</ul></nav>
-    <a class="btn btn--primary" href="#solicitar"><span>${esc(site.mainCta)}</span></a>
+    ${path === '/gracias/' ? '' : `<a class="btn btn--primary" href="#solicitar"><span>${esc(site.mainCta)}</span></a>`}
   </div>
 </header>`;
 }
 
-function footer() {
+function footer(path) {
   return `<footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
@@ -119,7 +119,7 @@ function footer() {
     <div>
       <p class="footer__h">Contacto</p>
       <ul>
-        <li><a href="#solicitar">${esc(site.mainCta)}</a></li>
+        <li><a href="${path === '/gracias/' ? '/contacto/' : '#solicitar'}">${esc(site.mainCta)}</a></li>
         <li><a href="/contacto/">Todas las formas de contacto</a></li>
         <li><a href="/aviso-legal/">Aviso legal y privacidad</a></li>
       </ul>
@@ -173,7 +173,7 @@ ${header(path)}
 <main id="contenido">
 ${body}
 </main>
-${footer()}
+${footer(path)}
 <script src="/js/main.js" defer></script>
 </body>
 </html>

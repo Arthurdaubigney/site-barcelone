@@ -315,3 +315,19 @@ a:hover .photo img,.card:hover .photo img,.tile:hover img{transform:scale(1.025)
   *,*::before,*::after{animation:none!important;transition-duration:.001ms!important}
   .statement .w{color:var(--ink)}.statement .w.em{color:var(--terra)}
 }
+
+/* Página de agradecimiento */
+.thanks{min-height:100svh;display:flex;align-items:center;padding-block:calc(var(--header-h) + 48px) 72px}
+.thanks__wrap{display:grid;gap:22px;justify-items:center;text-align:center;max-width:780px}
+.thanks__seal{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--olive);color:var(--on-dark)}
+.thanks .eyebrow{justify-content:center}
+.thanks h1{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+.thanks .lead{margin-inline:auto}
+.thanks__note{margin:6px 0 0;text-align:left;max-width:60ch}
+.thanks__steps{display:grid;gap:14px;text-align:left;max-width:60ch;width:100%;margin-top:6px}
+.thanks__steps li{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
+.thanks__steps li span{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--terra);color:#fff;font-weight:600;font-size:.9rem}
+.thanks__steps p{color:var(--ink-2);font-size:1rem}
+.thanks__steps strong{color:var(--ink)}
+.thanks__tip{color:var(--ink-2);font-size:.95rem;max-width:56ch}
+.thanks .actions{justify-content:center}
