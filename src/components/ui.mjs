@@ -1,7 +1,17 @@
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { site } from '../site.config.mjs';
 
 const manifest = JSON.parse(readFileSync(new URL('../content/images.manifest.json', import.meta.url)));
+
+// URL de imagen con huella del contenido: al cambiar una foto cambia la URL
+// y ningún navegador ni CDN sirve la versión anterior desde la caché.
+export function imgUrl(key, w) {
+  const rel = `/img/${key}-${w}.webp`;
+  let v = '';
+  try { v = '?v=' + createHash('sha1').update(readFileSync(new URL('../../public' + rel, import.meta.url))).digest('hex').slice(0, 8); } catch { /* sin fichero */ }
+  return rel + v;
+}
 
 export const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -11,18 +21,18 @@ export function img(key, { alt, title, sizes = '100vw', eager = false, cls = '',
   const m = manifest[key];
   if (!m) throw new Error(`Imagen desconocida: ${key}`);
   if (!alt) throw new Error(`Falta alt en la imagen ${key}`);
-  const srcset = m.widths.map((w) => `/img/${key}-${w}.webp ${w}w`).join(', ');
+  const srcset = m.widths.map((w) => `${imgUrl(key, w)} ${w}w`).join(', ');
   const mid = m.widths.includes(900) ? 900 : m.widths[m.widths.length - 1];
   const h = Math.round((m.h * mid) / m.w);
   const style = ratio ? ` style="aspect-ratio:${ratio}"` : '';
-  return `<img${cls ? ` class="${cls}"` : ''}${style} src="/img/${key}-${mid}.webp" srcset="${srcset}" sizes="${sizes}" width="${mid}" height="${h}" alt="${esc(alt)}" title="${esc(title || alt)}" ${
+  return `<img${cls ? ` class="${cls}"` : ''}${style} src="${imgUrl(key, mid)}" srcset="${srcset}" sizes="${sizes}" width="${mid}" height="${h}" alt="${esc(alt)}" title="${esc(title || alt)}" ${
     eager ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"'
   }>`;
 }
 
 export const imgSrcset = (key) => {
   const m = manifest[key];
-  return m.widths.map((w) => `/img/${key}-${w}.webp ${w}w`).join(', ');
+  return m.widths.map((w) => `${imgUrl(key, w)} ${w}w`).join(', ');
 };
 
 const icons = {

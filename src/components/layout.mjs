@@ -1,5 +1,5 @@
 import { site, nav } from '../site.config.mjs';
-import { esc, icon, imgSrcset } from './ui.mjs';
+import { esc, icon, imgSrcset, imgUrl } from './ui.mjs';
 
 const abs = (p) => site.url.replace(/\/$/, '') + p;
 
@@ -140,7 +140,7 @@ export function page({ path, title, description, body, schema = [], ogImage = '/
   // Si la imagen no llega al ancho pedido, se usa el mayor disponible.
   const preW = preloadImg ? (imgSrcset(preloadImg.key).split(',').map((x) => Number(x.trim().split(' ')[1].replace('w', ''))).filter((w) => w <= preloadImg.w).pop() || preloadImg.w) : 0;
   const pre = preloadImg
-    ? `<link rel="preload" as="image" href="/img/${preloadImg.key}-${preW}.webp" imagesrcset="${imgSrcset(preloadImg.key)}" imagesizes="${preloadImg.sizes}" fetchpriority="high">`
+    ? `<link rel="preload" as="image" href="${imgUrl(preloadImg.key, preW)}" imagesrcset="${imgSrcset(preloadImg.key)}" imagesizes="${preloadImg.sizes}" fetchpriority="high">`
     : '';
   return `<!doctype html>
 <html lang="${site.lang}" data-type="service">

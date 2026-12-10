@@ -50,7 +50,7 @@ for (const { p, html } of outputs) {
     if (/\.(css|js|svg|jpg|webp|xml|txt|woff2)$/.test(href)) { if (!existsSync(join(dist, href))) fail.push(`${p.path}: falta ${href}`); continue; }
     if (!known.has(href)) fail.push(`${p.path}: enlace roto ${href}`);
   }
-  for (const m of html.matchAll(/(?:src|srcset|href)="(\/img\/[^"\s,]+)/g)) if (!existsSync(join(dist, m[1]))) fail.push(`${p.path}: falta imagen ${m[1]}`);
+  for (const m of html.matchAll(/(?:src|srcset|href)="(\/img\/[^"\s,]+)/g)) if (!existsSync(join(dist, m[1].split("?")[0]))) fail.push(`${p.path}: falta imagen ${m[1]}`);
 }
 
 // sitemap, robots
