@@ -350,7 +350,7 @@ ${pageHero({
   eyebrow: 'Lo que valoramos y compramos',
   h1: 'Especialidades: <em>antigüedades, arte y objetos</em> de colección en Barcelona',
   lead: 'Monedas y billetes de colección, pieles, joyas antiguas, arte modernista, mobiliario, pintura, relojería, porcelana y alfombras. Si tiene dudas sobre una pieza, envíenos fotografías.',
-  image: img('escalera-modernista', { alt: 'Escalera modernista con barandilla de forja y techo decorado en el interior de una casa de Barcelona', title: 'Arte modernista en una escalera señorial de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  image: img('escalera-modernista', { alt: 'Gran armario de época de ébano con incrustaciones y bronces ante una pared de damasco rojo', title: 'Mobiliario de época y antigüedades de colección', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Especialidades' }],
 })}
 

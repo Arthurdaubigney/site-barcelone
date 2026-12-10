@@ -40,12 +40,13 @@
     ]
   },
   "escalera-modernista": {
-    "w": 1280,
-    "h": 1707,
+    "w": 1920,
+    "h": 2721,
     "widths": [
       480,
       900,
-      1280
+      1440,
+      1920
     ]
   },
   "puerta-vidriera-modernista": {
