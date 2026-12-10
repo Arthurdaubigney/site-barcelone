@@ -13,7 +13,7 @@ export const site = {
 
   // ⚠️ Formulario Tally: pegar aquí el ID (la parte final de https://tally.so/r/XXXXXX).
   // Mientras valga 'REEMPLAZAR_FORM_ID' se muestra un marcador elegante.
-  tallyFormId: 'REEMPLAZAR_FORM_ID',
+  tallyFormId: 'q5RXL7',
   // En Tally (Settings → Redirect on completion) poner: {url}/gracias/  → p. ej. https://www.casabellver.example/gracias/
 
   // Titular real del sitio (única dirección). No existe local en España:
