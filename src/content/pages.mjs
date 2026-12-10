@@ -84,7 +84,7 @@ function home() {
         <div class="card__body"><h3>Compra de herencias y lotes</h3><p>Valoramos la vivienda completa, hacemos una oferta por escrito, pagamos por transferencia y retiramos las piezas.</p><span class="card__go">Vender una herencia ${icon('arrow', 18)}</span></div>
       </a>
       <a class="card" href="/especialidades/">
-        <div class="photo">${img('reloj-dorado-pared', { alt: 'Reloj de pared sueco dorado con guirnaldas de laurel tallado', title: 'Tasación y valoración de relojería y arte antiguo', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
+        <div class="photo">${img('reloj-dorado-pared', { alt: 'Reloj de sobremesa rococó de bronce con figuras y esfera esmaltada', title: 'Tasación y valoración de relojería y arte antiguo', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
         <div class="card__body"><h3>Tasación y valoración de arte</h3><p>Atribución, estado y valor de mercado de pintura, escultura, joyas antiguas, monedas, pieles y objetos de colección.</p><span class="card__go">Ver especialidades ${icon('arrow', 18)}</span></div>
       </a>
     </div>
@@ -97,7 +97,7 @@ function home() {
     <div class="mosaic">
       <a class="tile tile--a" href="/monedas-billetes-coleccion-barcelona/">${img('monedas-bronce-vitrina', { alt: 'Monedas antiguas de bronce expuestas en una vitrina', title: 'Monedas y billetes de colección en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Monedas y billetes de colección</h3><p>Numismática, billetes españoles y extranjeros, álbumes y colecciones completas.</p></span></a>
       <a class="tile tile--b" href="/abrigos-pieles-antiguos-barcelona/">${img('abrigos-piel-percha', { alt: 'Abrigos de piel de distintos tonos colgados en una percha', title: 'Compra de abrigos de piel y peletería antigua en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Pieles y abrigos de piel</h3><p>Visón, astracán, estolas y peletería de época.</p></span></a>
-      <a class="tile tile--c" href="/joyas-antiguas-barcelona/">${img('collar-joya-antigua', { alt: 'Collar antiguo de diseño Art Déco con piedras talladas', title: 'Compra de joyas antiguas en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Joyas antiguas</h3><p>Collares, broches y pulseras de época.</p></span></a>
+      <a class="tile tile--c" href="/joyas-antiguas-barcelona/">${img('collar-joya-antigua', { alt: 'Broche libélula de época con alas esmaltadas translúcidas y piedras', title: 'Compra de joyas antiguas en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Joyas antiguas</h3><p>Collares, broches y pulseras de época.</p></span></a>
       <a class="tile tile--d" href="/especialidades/#modernismo">${img('puerta-vidriera-modernista', { alt: 'Puerta modernista con vidriera esmaltada y marco de estuco en Barcelona', title: 'Arte y vidrieras modernistas', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Arte modernista catalán</h3><p>Vidrieras, mobiliario, cerámica y forja.</p></span></a>
       <a class="tile tile--e" href="/especialidades/#mobiliario">${img('salon-espejos', { alt: 'Salón señorial con espejo dorado, marcos tallados y mobiliario de época', title: 'Mobiliario y espejos de época', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Mobiliario de época</h3><p>Aparadores, escritorios, vitrinas y espejos.</p></span></a>
     </div>
@@ -340,7 +340,7 @@ function especialidades() {
     { id: 'joyas', href: '/joyas-antiguas-barcelona/', key: 'brazalete-art-deco', h: 'Joyas antiguas', p: 'Collares, broches, pulseras y pendientes modernistas, Art Déco y de principios del siglo XX. Valoramos el diseño, la época, el taller y el estado del conjunto.', chips: ['Modernista', 'Art Déco', 'Broches', 'Collares', 'Pulseras'], alt: 'Brazalete Art Déco con piedras talladas de colores' },
     { id: 'mobiliario', key: 'espejo-aparador-caoba', h: 'Mobiliario de época y espejos', p: 'Aparadores, consolas, escritorios, vitrinas, sillería y espejos de los siglos XVIII al XX. Miramos la construcción, la madera, los herrajes y las restauraciones para distinguir lo original de lo reformado.', chips: ['Estilo isabelino', 'Alfonsino', 'Art Déco', 'Caoba y nogal', 'Marquetería'], alt: 'Espejo y aparador de caoba tallada con repisas de mármol en un salón de época' },
     { id: 'modernismo', key: 'puerta-vidriera-modernista', h: 'Arte y vidrieras modernistas', p: 'El Modernisme es el corazón del patrimonio decorativo catalán: vidrieras, mobiliario, forja, cerámica y objetos de la Barcelona de 1900. Conocemos a los talleres y a los coleccionistas que los buscan.', chips: ['Vidrieras', 'Mobiliario modernista', 'Forja', 'Azulejería', 'Cerámica'], alt: 'Puerta de vidriera modernista con esmaltes verdes y rojizos' },
-    { id: 'relojeria', key: 'reloj-bolsillo-musgo', h: 'Relojería antigua', p: 'Relojes de bolsillo, sobremesa, pared y de caja alta. Valoramos la maquinaria, la marca, la caja y el estado de funcionamiento, que a menudo explican más del precio que la propia estética.', chips: ['Bolsillo', 'Sobremesa', 'Carrillón', 'Pared', 'Cronómetros'], alt: 'Reloj de bolsillo antiguo con tapa abierta sobre un fondo desenfocado' },
+    { id: 'relojeria', key: 'reloj-bolsillo-musgo', h: 'Relojería antigua', p: 'Relojes de bolsillo, sobremesa, pared y de caja alta. Valoramos la maquinaria, la marca, la caja y el estado de funcionamiento, que a menudo explican más del precio que la propia estética.', chips: ['Bolsillo', 'Sobremesa', 'Carrillón', 'Pared', 'Cronómetros'], alt: 'Reloj de bolsillo antiguo con esfera blanca de números romanos y subesfera de segundos' },
     { id: 'porcelana', key: 'porcelana-estanteria', h: 'Porcelana, cerámica y vajillas', p: 'Vajillas completas, figuras, jarrones y cerámica popular o de autor. Revisamos marcas de fábrica, sellos y fisuras; en porcelana, una pequeña reparación cambia el valor.', chips: ['Limoges', 'Cerámica de La Bisbal', 'Cerámica catalana', 'Figuras', 'Vajillas'], alt: 'Estantería de una tienda de antigüedades con vajilla y figuras de porcelana' },
     { id: 'alfombras', key: 'alfombra-persa', h: 'Alfombras y tapices', p: 'Alfombras persas, anatolias, caucásicas y tapices europeos. El tejido, los tintes y el estado del anudado deciden el valor: valoramos cada pieza al detalle.', chips: ['Persas', 'Anatolias', 'Caucásicas', 'Tapices'], alt: 'Alfombra persa antigua de campo marfil con decoración floral' },
     { id: 'pintura', key: 'jarrones-art-nouveau', h: 'Pintura, arte decorativo y escultura', p: 'Óleos, acuarelas y grabados; objetos de arte decorativo; bronces y esculturas. Atribución, firma, procedencia y estado de conservación son los cuatro ejes de cada informe.', chips: ['Óleo', 'Grabado', 'Bronce', 'Escultura'], alt: 'Jarrones esmaltados de estilo Art Nouveau sobre un mantel bordado junto a sillones de época' },
@@ -537,7 +537,7 @@ ${pageHero({
   eyebrow: 'Sobre Casa Bellver',
   h1: 'Quiénes somos: <em>anticuarios independientes</em> en Barcelona y toda España',
   lead: 'Somos anticuarios independientes y nos desplazamos por Barcelona y toda España: sin intermediarios, sin local ni escaparates y con una persona de referencia para cada cliente.',
-  image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa de caja tallada con esfera dorada sobre fondo oscuro', title: 'Relojería antigua de caja tallada y esfera dorada', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa inglés de caoba con esfera de latón y remate de bronce', title: 'Relojería antigua de sobremesa en caja de caoba', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Quiénes somos' }],
 })}
 
@@ -795,13 +795,13 @@ const joyas = () => categoryPage({
   eyebrow: 'Bijouterie y joyería de época',
   h1: 'Compra y tasación de joyas antiguas <em>en Barcelona</em>',
   lead: 'Valoramos y compramos joyas antiguas: collares, broches, pulseras, pendientes y conjuntos modernistas, Art Déco y de principios del siglo XX. Tasación gratuita a domicilio.',
-  hero: { key: 'collar-joya-antigua', alt: 'Collar antiguo de diseño Art Déco con piedras talladas', title: 'Collar de época de estilo Art Déco' },
+  hero: { key: 'collar-joya-antigua', alt: 'Broche libélula de época con alas esmaltadas translúcidas y piedras', title: 'Broche modernista de época con esmaltes' },
   split: { eyebrow: 'Cómo se valora', h2: 'El valor <em>está en el diseño</em>', prose: [
     'Una joya antigua se valora por su <strong>época</strong>, su <strong>estilo</strong>, su taller o firma, su estado y su conjunto: el estuche original, los papeles o una fotografía familiar suman. Examinamos el diseño y la factura con lupa y le explicamos qué hace especial cada pieza.',
     'Compramos piezas sueltas, joyeros completos y joyas de herencia, y también bisutería de autor y de casas históricas.' ],
-    key: 'brazalete-art-deco', alt: 'Brazalete Art Déco con piedras talladas de colores', title: 'Valoración de un brazalete Art Déco' },
+    key: 'brazalete-art-deco', alt: 'Brazalete rígido de época con esmaltes de colores y motivos decorativos', title: 'Valoración de un brazalete esmaltado de época' },
   wants: { h2: 'Del broche <em>al joyero completo</em>', items: ['Joyería modernista y Art Déco', 'Broches, collares, pulseras y pendientes', 'Conjuntos y estuches originales', 'Bisutería de autor y de casas históricas', 'Joyeros y herencias completas'] },
-  second: { key: 'broche-perlas', alt: 'Broche antiguo de diseño floral con perlas y piedras', title: 'Broche de época con perlas' },
+  second: { key: 'broche-perlas', alt: 'Broche modernista de motivo floral con esmaltes verdes, perlas y piedras', title: 'Broche modernista de época con esmaltes' },
   stepsTitle: 'Cómo preparar <em>sus joyas</em>',
   steps: [['No las limpie', 'Evite pulidos y productos: pueden dañar los engastes y la pátina.'], ['Guárdelas por separado', 'Cada pieza en su bolsita o estuche, sin roces.'], ['Conserve estuches y papeles', 'El estuche original y los certificados suman valor.'], ['Fotografíe con luz natural', 'Una foto de conjunto y otra de cada pieza, sin flash.']],
   faqTitle: 'Sobre <em>joyas antiguas</em>',

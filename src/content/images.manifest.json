@@ -1,251 +1,254 @@
 {
- "salon-luminoso": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "aparador-tallado": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "reloj-dorado-pared": {
-  "w": 1280,
-  "h": 1751,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "reloj-sobremesa-tallado": {
-  "w": 1280,
-  "h": 1549,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "escalera-modernista": {
-  "w": 1280,
-  "h": 1707,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "puerta-vidriera-modernista": {
-  "w": 1280,
-  "h": 1924,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "salon-espejos": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "espejo-aparador-caoba": {
-  "w": 1920,
-  "h": 1672,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "alfombra-persa": {
-  "w": 1280,
-  "h": 1603,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "puerta-casa-calvet": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "silla-gaudi": {
-  "w": 1280,
-  "h": 1920,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "porcelana-estanteria": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "tejados-eixample": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "tienda-viajes-antiguos": {
-  "w": 1920,
-  "h": 1280,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "jarrones-art-nouveau": {
-  "w": 1920,
-  "h": 1105,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "reloj-bolsillo-musgo": {
-  "w": 1280,
-  "h": 1280,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "espejo-dorado-bambu": {
-  "w": 1280,
-  "h": 1707,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "armario-vitrina": {
-  "w": 1280,
-  "h": 2034,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "monedas-bronce-vitrina": {
-  "w": 1920,
-  "h": 1074,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "monedas-expositor": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "billete-antiguo-kronen": {
-  "w": 1920,
-  "h": 1145,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "abrigos-piel-percha": {
-  "w": 1920,
-  "h": 1440,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "abrigo-vison": {
-  "w": 1280,
-  "h": 2075,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "collar-joya-antigua": {
-  "w": 1280,
-  "h": 1707,
-  "widths": [
-   480,
-   900,
-   1280
-  ]
- },
- "brazalete-art-deco": {
-  "w": 1920,
-  "h": 1485,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- },
- "broche-perlas": {
-  "w": 1920,
-  "h": 1042,
-  "widths": [
-   480,
-   900,
-   1440,
-   1920
-  ]
- }
+  "salon-luminoso": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "aparador-tallado": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "reloj-dorado-pared": {
+    "w": 1920,
+    "h": 2356,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "reloj-sobremesa-tallado": {
+    "w": 1920,
+    "h": 2400,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "escalera-modernista": {
+    "w": 1280,
+    "h": 1707,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "puerta-vidriera-modernista": {
+    "w": 1280,
+    "h": 1924,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "salon-espejos": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "espejo-aparador-caoba": {
+    "w": 1920,
+    "h": 1672,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "alfombra-persa": {
+    "w": 1280,
+    "h": 1603,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "puerta-casa-calvet": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "silla-gaudi": {
+    "w": 1280,
+    "h": 1920,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "porcelana-estanteria": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "tejados-eixample": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "tienda-viajes-antiguos": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "jarrones-art-nouveau": {
+    "w": 1920,
+    "h": 1105,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "reloj-bolsillo-musgo": {
+    "w": 1022,
+    "h": 1372,
+    "widths": [
+      480,
+      900,
+      1022
+    ]
+  },
+  "espejo-dorado-bambu": {
+    "w": 1280,
+    "h": 1707,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "armario-vitrina": {
+    "w": 1280,
+    "h": 2034,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "monedas-bronce-vitrina": {
+    "w": 1920,
+    "h": 1074,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "monedas-expositor": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "billete-antiguo-kronen": {
+    "w": 1920,
+    "h": 1145,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "abrigos-piel-percha": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "abrigo-vison": {
+    "w": 1280,
+    "h": 2075,
+    "widths": [
+      480,
+      900,
+      1280
+    ]
+  },
+  "collar-joya-antigua": {
+    "w": 1920,
+    "h": 2009,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "brazalete-art-deco": {
+    "w": 1920,
+    "h": 2171,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  },
+  "broche-perlas": {
+    "w": 1920,
+    "h": 2551,
+    "widths": [
+      480,
+      900,
+      1440,
+      1920
+    ]
+  }
 }
