@@ -29,7 +29,7 @@ export const site = {
     locality: 'Beaune',
     country: 'FR',
     countryName: 'Francia',
-    email: null,
+    email: 'francoisseculapub@gmail.com',
     host: 'Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, EE. UU.',
   },
 
