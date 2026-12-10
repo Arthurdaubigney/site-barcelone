@@ -304,7 +304,7 @@ ${pageHero({
         ].map((t) => `<li>${icon('check', 18)}<span>${esc(t)}</span></li>`).join('')}
       </ul>
     </div>
-    <div class="split__media photo wide">${img('espejo-dorado-bambu', { alt: 'Gran espejo dorado entre paneles pintados con bambú en un salón señorial', title: 'Valoración de espejos y salones señoriales en herencias', sizes: '(max-width:900px) 100vw, 50vw' })}</div>
+    <div class="split__media photo wide">${img('espejo-dorado-bambu', { alt: 'Salón señorial con paneles de tapiz rojo, chimenea de mármol y sofás de época', title: 'Valoración de mobiliario y salones señoriales en herencias', sizes: '(max-width:900px) 100vw, 50vw' })}</div>
   </div>
 </section>
 
