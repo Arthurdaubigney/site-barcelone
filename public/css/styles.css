@@ -204,6 +204,8 @@ a:hover .photo img,.card:hover .photo img,.tile:hover img{transform:scale(1.025)
 /* Listas de zonas */
 .zones{display:block;width:100%;border-top:1px solid var(--line)}
 .split>.zones{grid-column:7/13}
+.split>.ticks{grid-column:8/13}
+@media (max-width:900px){.split>.ticks{grid-column:auto}}
 .zones li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:22px 4px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.7rem;line-height:1.15;transition:padding var(--duration-fast) var(--ease-smooth-out),color var(--duration-fast)}
 .zones li:hover{padding-left:14px;color:var(--terra-2)}
 .zones li span{font-family:var(--sans);font-size:.88rem;color:var(--ink-2);text-align:right;max-width:20ch;line-height:1.35}

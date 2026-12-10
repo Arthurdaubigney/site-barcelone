@@ -57,7 +57,7 @@ function home() {
 <section class="hero" data-enter>
   <div class="wrap hero__grid">
     <div class="hero__copy">
-      <p class="eyebrow e1">Servicio a domicilio · Barcelona y toda España</p>
+      <p class="eyebrow e1">Nos desplazamos · Barcelona y toda España</p>
       <h1 class="e2">Anticuarios a domicilio en Barcelona <em>y toda España</em></h1>
       <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, monedas y billetes de colección, abrigos de piel, joyas antiguas, arte modernista y herencias completas en Barcelona, Cataluña y toda España.</p>
       <div class="actions e4">${ctaMain()}${ctaPhotos()}</div>
@@ -535,8 +535,8 @@ function despacho() {
   const body = `
 ${pageHero({
   eyebrow: 'Sobre Casa Bellver',
-  h1: 'Quiénes somos: <em>anticuarios a domicilio</em> en Barcelona y toda España',
-  lead: 'Somos un equipo de anticuarios independientes que va a su casa: sin intermediarios, sin local ni escaparates y con una persona de referencia para cada cliente.',
+  h1: 'Quiénes somos: <em>anticuarios independientes</em> en Barcelona y toda España',
+  lead: 'Somos anticuarios independientes y nos desplazamos por Barcelona y toda España: sin intermediarios, sin local ni escaparates y con una persona de referencia para cada cliente.',
   image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa de caja tallada con esfera dorada sobre fondo oscuro', title: 'Relojería antigua de caja tallada y esfera dorada', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Quiénes somos' }],
 })}
@@ -545,14 +545,14 @@ ${pageHero({
   <div class="wrap split">
     <div class="split__copy">
       <p class="eyebrow">Nuestra manera de trabajar</p>
-      <h2>Rigor de tasador, <em>trato cercano y a domicilio</em></h2>
+      <h2>Rigor de tasador, <em>trato cercano y personal</em></h2>
       <div class="prose">
         <p>Casa Bellver nace de una idea sencilla: quien tiene antigüedades en casa merece un interlocutor serio, que no tenga prisa y que sepa explicar cada cifra. Valoramos, compramos y, si lo prefiere, le orientamos hacia otra vía de venta.</p>
         <p>Trabajamos con tres principios: <strong>honestidad</strong> en la valoración, <strong>claridad</strong> en la oferta y <strong>discreción</strong> con todo lo que vemos en su casa.</p>
       </div>
     </div>
     <ul class="ticks">
-      ${['Independientes: no vinculados a galerías ni casas de subastas', 'Valoración explicada pieza a pieza', 'Ofertas siempre por escrito', 'Retirada, embalaje y transporte incluidos', 'Confidencialidad total'].map((t) => `<li>${icon('check', 18)}<span>${esc(t)}</span></li>`).join('')}
+      ${['Independientes: no vinculados a galerías ni casas de subastas', 'Valoración explicada pieza a pieza', 'Ofertas siempre por escrito', 'Nos desplazamos y nos ocupamos de la retirada y el embalaje', 'Confidencialidad total'].map((t) => `<li>${icon('check', 18)}<span>${esc(t)}</span></li>`).join('')}
     </ul>
   </div>
 </section>
@@ -573,9 +573,9 @@ ${tallyForm({ title: 'Hablemos <em>de sus piezas</em>' })}`;
 
   return {
     path,
-    title: 'Quiénes Somos: Anticuarios a Domicilio | Casa Bellver',
+    title: 'Quiénes Somos: Anticuarios Independientes | Casa Bellver',
     description:
-      'Conozca Casa Bellver: anticuarios independientes que tasan y compran a domicilio en Barcelona y toda España, con honestidad, claridad y discreción.',
+      'Conozca Casa Bellver: anticuarios independientes que se desplazan por Barcelona y toda España para tasar y comprar, con honestidad, claridad y discreción.',
     body,
     schema: [breadcrumbSchema(trail)],
     preloadImg: { key: 'reloj-sobremesa-tallado', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },

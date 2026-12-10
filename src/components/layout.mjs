@@ -71,7 +71,7 @@ function header(path) {
   <div class="wrap header__bar">
     <a class="brand" href="/" aria-label="${esc(site.name)} — inicio">
       <svg class="brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 28V12h8.2c3.4 0 5.3 1.7 5.3 4.3 0 1.9-1.1 3.2-2.9 3.8 2.4.5 3.9 2 3.9 4.3 0 3-2.3 3.6-5.9 3.6H12Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-      <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios a domicilio · España</span></span>
+      <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios · Barcelona y toda España</span></span>
     </a>
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
     ${path === '/gracias/' ? '' : '<a class="btn btn--primary btn--sm header__cta" href="#solicitar"><span>Tasación gratuita</span></a>'}
@@ -89,9 +89,9 @@ function footer(path) {
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <p class="footer__name">${esc(site.name)}</p>
-      <p>Anticuarios a domicilio en Barcelona y toda España: nos desplazamos a su casa para tasar y comprar antigüedades. Sin local de atención al público.</p>
-      <p class="footer__ca">Antiquaris a domicili · Barcelona i tot Espanya</p>
-      <p class="footer__pin">${icon('pin', 18)}<span>Servicio a domicilio, sin local abierto al público</span></p>
+      <p>Anticuarios independientes: nos desplazamos por Barcelona y toda España para tasar y comprar antigüedades. Sin local de atención al público.</p>
+      <p class="footer__ca">Antiquaris · Barcelona i tot Espanya</p>
+      <p class="footer__pin">${icon('pin', 18)}<span>Nos desplazamos por Barcelona y toda España</span></p>
     </div>
     <div>
       <p class="footer__h">Servicios</p>
