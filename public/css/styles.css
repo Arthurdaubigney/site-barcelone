@@ -331,3 +331,57 @@ a:hover .photo img,.card:hover .photo img,.tile:hover img{transform:scale(1.025)
 .thanks__steps strong{color:var(--ink)}
 .thanks__tip{color:var(--ink-2);font-size:.95rem;max-width:56ch}
 .thanks .actions{justify-content:center}
+
+/* ================================================================
+   Identidad mediterránea: rajola hidràulica, arcos y azulejo
+   ================================================================ */
+:root{--azul:#2f5a78;--ocre:#c9a24a}
+
+/* Franja de azulejo bajo el borde superior */
+.header::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6'%3E%3Crect width='24' height='6' fill='%233b4128'/%3E%3Cpath d='M12 0l6 3-6 3-6-3z' fill='%23d9a36f'/%3E%3Cpath d='M0 3l3-3 3 3-3 3zM18 3l3-3 3 3-3 3z' fill='%23a9512f'/%3E%3C/svg%3E") repeat-x center/24px 6px}
+.header__bar{padding-top:6px}
+
+/* Cenefa de rajola hidràulica (antes del pie) */
+.azulejo{height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Crect width='56' height='56' fill='%23efe3cf'/%3E%3Crect x='1.5' y='1.5' width='53' height='53' fill='none' stroke='%238a6a3b' stroke-width='1'/%3E%3Cg fill='%23a9512f'%3E%3Ccircle cx='28' cy='19' r='7'/%3E%3Ccircle cx='28' cy='37' r='7'/%3E%3Ccircle cx='19' cy='28' r='7'/%3E%3Ccircle cx='37' cy='28' r='7'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='5' fill='%23efe3cf'/%3E%3Ccircle cx='28' cy='28' r='2.4' fill='%232f5a78'/%3E%3Cg fill='%232f5a78'%3E%3Cpath d='M0 0h9L0 9z'/%3E%3Cpath d='M56 0v9L47 0z'/%3E%3Cpath d='M0 56v-9l9 9z'/%3E%3Cpath d='M56 56h-9l9-9z'/%3E%3C/g%3E%3C/svg%3E") repeat-x center/44px 44px;border-block:1px solid var(--bronze)}
+
+/* Eyebrow: roseta de cuatro pétalos en lugar de línea */
+.eyebrow::before{content:"";width:13px;height:13px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg%3E%3Ccircle cx='10' cy='5.5' r='4'/%3E%3Ccircle cx='10' cy='14.5' r='4'/%3E%3Ccircle cx='5.5' cy='10' r='4'/%3E%3Ccircle cx='14.5' cy='10' r='4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg%3E%3Ccircle cx='10' cy='5.5' r='4'/%3E%3Ccircle cx='10' cy='14.5' r='4'/%3E%3Ccircle cx='5.5' cy='10' r='4'/%3E%3Ccircle cx='14.5' cy='10' r='4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Marcos en arco (portal de casa señorial) */
+.hero__media,.phero__media{border-radius:999px 999px var(--r) var(--r)}
+.hero__media::after{border-radius:999px 999px 2px 2px;inset:16px}
+.phero__media{box-shadow:0 0 0 1px var(--line),0 0 0 9px var(--paper),0 0 0 10px var(--line)}
+.hero__media{box-shadow:0 0 0 9px var(--paper),0 0 0 10px var(--bronze)}
+@media (max-width:900px){.hero__media,.phero__media{border-radius:260px 260px var(--r) var(--r)}.hero__media::after{border-radius:244px 244px 2px 2px}}
+
+/* Enunciado entre comillas angulares españolas */
+.statement p::before{content:"«";color:var(--terra);margin-right:.12em}
+.statement p::after{content:"»";color:var(--terra);margin-left:.1em}
+
+/* Esquinas y detalles de tarjeta con azulejo */
+.card{position:relative}
+.card::after{content:"";position:absolute;top:0;right:0;width:46px;height:46px;border-top-right-radius:var(--r);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Crect width='56' height='56' fill='%23efe3cf'/%3E%3Crect x='1.5' y='1.5' width='53' height='53' fill='none' stroke='%238a6a3b' stroke-width='1'/%3E%3Cg fill='%23a9512f'%3E%3Ccircle cx='28' cy='19' r='7'/%3E%3Ccircle cx='28' cy='37' r='7'/%3E%3Ccircle cx='19' cy='28' r='7'/%3E%3Ccircle cx='37' cy='28' r='7'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='5' fill='%23efe3cf'/%3E%3Ccircle cx='28' cy='28' r='2.4' fill='%232f5a78'/%3E%3Cg fill='%232f5a78'%3E%3Cpath d='M0 0h9L0 9z'/%3E%3Cpath d='M56 0v9L47 0z'/%3E%3Cpath d='M0 56v-9l9 9z'/%3E%3Cpath d='M56 56h-9l9-9z'/%3E%3C/g%3E%3C/svg%3E") center/46px 46px;clip-path:polygon(0 0,100% 0,100% 100%);opacity:.0;transition:opacity var(--duration-fast)}
+a.card:hover::after{opacity:1}
+
+/* Pie: línea catalana */
+.footer__ca{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:#d9a36f;margin-top:14px}
+
+/* Contacto: filete de azulejo superior */
+.section--contact{border-top:0}
+.section--contact::after{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6'%3E%3Crect width='24' height='6' fill='%233b4128'/%3E%3Cpath d='M12 0l6 3-6 3-6-3z' fill='%23d9a36f'/%3E%3Cpath d='M0 3l3-3 3 3-3 3zM18 3l3-3 3 3-3 3z' fill='%23a9512f'/%3E%3C/svg%3E") repeat-x center/24px 6px}
+
+/* ---- Gracias: portal en arco con azulejo ---- */
+.thanks{position:relative;overflow:hidden;background:radial-gradient(70% 60% at 50% 0%,rgba(201,162,74,.18),transparent 70%)}
+.thanks::before,.thanks::after{content:"";position:absolute;top:0;bottom:0;width:clamp(0px,9vw,130px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Crect width='56' height='56' fill='%23efe3cf'/%3E%3Crect x='1.5' y='1.5' width='53' height='53' fill='none' stroke='%238a6a3b' stroke-width='1'/%3E%3Cg fill='%23a9512f'%3E%3Ccircle cx='28' cy='19' r='7'/%3E%3Ccircle cx='28' cy='37' r='7'/%3E%3Ccircle cx='19' cy='28' r='7'/%3E%3Ccircle cx='37' cy='28' r='7'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='5' fill='%23efe3cf'/%3E%3Ccircle cx='28' cy='28' r='2.4' fill='%232f5a78'/%3E%3Cg fill='%232f5a78'%3E%3Cpath d='M0 0h9L0 9z'/%3E%3Cpath d='M56 0v9L47 0z'/%3E%3Cpath d='M0 56v-9l9 9z'/%3E%3Cpath d='M56 56h-9l9-9z'/%3E%3C/g%3E%3C/svg%3E") repeat-y center top/56px 56px;opacity:.9}
+.thanks::before{left:0;border-right:1px solid var(--bronze)}
+.thanks::after{right:0;border-left:1px solid var(--bronze)}
+.thanks__seal{width:112px;height:140px;border-radius:999px 999px 8px 8px;background:var(--olive);color:#f1ead9;box-shadow:0 0 0 7px var(--paper),0 0 0 8px var(--bronze),0 22px 40px -22px rgba(59,65,40,.8);margin-bottom:12px}
+.thanks__seal .ico{stroke-width:1.6}
+.thanks h1 em{display:block;font-size:1.12em;margin-bottom:.06em}
+.thanks__wrap{position:relative;z-index:1}
+.thanks__note{background:var(--paper);box-shadow:0 14px 30px -26px rgba(43,38,31,.6)}
+.thanks__steps li{box-shadow:0 12px 24px -22px rgba(43,38,31,.55);transition:transform var(--duration-fast) var(--ease-smooth-out)}
+.thanks__steps li:hover{transform:translateY(-2px)}
+.thanks__steps li span{font-family:var(--serif);font-size:1.25rem;width:34px;height:34px;box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--terra)}
+.thanks__tip{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--ink-2)}
+@media (max-width:640px){.thanks::before,.thanks::after{width:14px;background-size:28px 28px}.thanks__seal{width:92px;height:116px}}

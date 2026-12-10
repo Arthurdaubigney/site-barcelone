@@ -90,6 +90,7 @@ function footer(path) {
     <div class="footer__brand">
       <p class="footer__name">${esc(site.name)}</p>
       <p>Despacho independiente de anticuarios y peritos tasadores en ${esc(site.address.district)}, ${esc(site.address.locality)}. Trabajamos en Cataluña y nos desplazamos por toda España.</p>
+      <p class="footer__ca">Antiquaris i taxadors d'art · Barcelona</p>
       <p class="footer__pin">${icon('pin', 18)}<span>${esc(site.address.district)}, ${esc(site.address.locality)}</span></p>
     </div>
     <div>
@@ -165,7 +166,7 @@ export function page({ path, title, description, body, schema = [], ogImage = '/
 <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 ${pre}
-<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/styles.css?v=${globalThis.__ASSET_V || ''}">
 ${ld}
 </head>
 <body>
@@ -173,8 +174,9 @@ ${header(path)}
 <main id="contenido">
 ${body}
 </main>
+<div class="azulejo" aria-hidden="true"></div>
 ${footer(path)}
-<script src="/js/main.js" defer></script>
+<script src="/js/main.js?v=${globalThis.__ASSET_V || ''}" defer></script>
 </body>
 </html>
 `;

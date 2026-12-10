@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync, cpSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { site } from './site.config.mjs';
 import { pages } from './content/pages.mjs';
 import { page } from './components/layout.mjs';
@@ -14,6 +15,9 @@ const fail = [];
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 cpSync(join(root, 'public'), dist, { recursive: true });
+
+// Versión de CSS/JS en la URL: evita que un navegador o CDN sirva estilos antiguos.
+globalThis.__ASSET_V = createHash('sha1').update(readFileSync(join(root, 'public/css/styles.css'))).update(readFileSync(join(root, 'public/js/main.js'))).digest('hex').slice(0, 8);
 
 const urls = new Set(['/']);
 const outputs = [];
@@ -41,8 +45,8 @@ for (const p of pages) {
 // Enlaces internos
 const known = new Set(pages.map((p) => p.path));
 for (const { p, html } of outputs) {
-  for (const m of html.matchAll(/href="(\/[^"#]*)(#[^"]*)?"/g)) {
-    const href = m[1];
+  for (const m of html.matchAll(/(?:href|src)="(\/[^"#]*)(#[^"]*)?"/g)) {
+    const href = m[1].split('?')[0];
     if (/\.(css|js|svg|jpg|webp|xml|txt|woff2)$/.test(href)) { if (!existsSync(join(dist, href))) fail.push(`${p.path}: falta ${href}`); continue; }
     if (!known.has(href)) fail.push(`${p.path}: enlace roto ${href}`);
   }

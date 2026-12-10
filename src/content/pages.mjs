@@ -812,9 +812,9 @@ function gracias() {
   const body = `
 <section class="thanks" data-enter>
   <div class="wrap thanks__wrap">
-    <span class="thanks__seal e1" aria-hidden="true">${icon('check', 34)}</span>
+    <span class="thanks__seal e1" aria-hidden="true">${icon('check', 44)}</span>
     <p class="eyebrow e1">Solicitud enviada</p>
-    <h1 class="e2">Hemos recibido <em>su solicitud</em></h1>
+    <h1 class="e2"><em>¡Gracias!</em> Hemos recibido su solicitud</h1>
     <p class="lead e3">Gracias por escribirnos. Su solicitud ya está en nuestras manos y nos pondremos en contacto con usted <strong>lo antes posible</strong>.</p>
     <div class="callout thanks__note e3">
       <p><strong>No hace falta que la envíe de nuevo.</strong> Enviar varias solicitudes puede hacer que nuestras respuestas acaben en la carpeta de spam. Nosotros nos encargamos de contactarle.</p>
