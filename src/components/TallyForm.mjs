@@ -17,7 +17,7 @@ export function tallyForm({
   bullets = [
     'Tasación gratuita a domicilio en Barcelona y toda Cataluña',
     'Fotografías de conjunto y de cada pieza, con una referencia de tamaño',
-    'Compramos al contado si la oferta le interesa; si no, no hay compromiso',
+    'Si la oferta le interesa, pagamos por transferencia; si no, no hay compromiso',
   ],
   height = 720,
 } = {}) {

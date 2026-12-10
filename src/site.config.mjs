@@ -1,10 +1,10 @@
 // Configuración central del sitio. Es lo único que hay que tocar para
-// poner el despacho en producción (dominio, formulario Tally, contacto).
+// poner el sitio en producción (dominio, formulario Tally, contacto).
 
 export const site = {
   name: 'Casa Bellver',
-  legalLine: 'Casa Bellver · Anticuarios y Tasadores de Arte',
-  tagline: 'Anticuarios y tasadores de arte en Barcelona',
+  legalLine: 'Casa Bellver · Anticuarios a domicilio',
+  tagline: 'Anticuarios a domicilio en Barcelona y toda España',
   lang: 'es',
   locale: 'es_ES',
 
@@ -16,20 +16,26 @@ export const site = {
   tallyFormId: 'REEMPLAZAR_FORM_ID',
   // En Tally (Settings → Redirect on completion) poner: {url}/gracias/  → p. ej. https://www.casabellver.example/gracias/
 
-  // Dirección pública: solo barrio y ciudad, sin número ni código postal.
-  address: {
-    locality: 'Barcelona',
-    district: "L'Eixample",
-    region: 'Cataluña',
-    country: 'ES',
+  // Titular real del sitio (única dirección). No existe local en España:
+  // los anticuarios se desplazan a domicilio.
+  owner: {
+    name: 'François SECULA',
+    form: 'empresario individual',
+    siren: '529 601 486',
+    siret: '529 601 486 00010',
+    vat: 'FR51529601486',
+    street: '21 rue du Docteur Tassin',
+    postalCode: '21200',
+    locality: 'Beaune',
+    country: 'FR',
+    countryName: 'Francia',
+    email: 'francoisseculapub@gmail.com',
+    host: 'Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, EE. UU.',
   },
 
   // ⚠️ Añadir cuando existan datos reales (aparecerán en JSON-LD y pie).
-  email: null,
+  email: 'francoisseculapub@gmail.com',
   phone: null,
-
-  // Coordenadas aproximadas del centro de L'Eixample (solo para schema.org geo).
-  geo: { lat: 41.3917, lng: 2.1649 },
 
   areaServed: [
     'Barcelona', "L'Eixample", 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Sitges',
@@ -47,5 +53,5 @@ export const nav = [
   { href: '/especialidades/', label: 'Especialidades' },
   { href: '/zonas/', label: 'Zonas' },
   { href: '/guia-tasacion-herencias/', label: 'Guía' },
-  { href: '/despacho/', label: 'El despacho' },
+  { href: '/despacho/', label: 'Quiénes somos' },
 ];

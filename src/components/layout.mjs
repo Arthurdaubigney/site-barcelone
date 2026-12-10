@@ -6,36 +6,36 @@ const abs = (p) => site.url.replace(/\/$/, '') + p;
 export function businessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': ['AntiqueStore', 'ProfessionalService'],
+    '@type': 'ProfessionalService',
     '@id': abs('/#negocio'),
     name: site.name,
     alternateName: `${site.name} Antigüedades`,
     url: abs('/'),
     description:
-      'Despacho independiente de anticuarios y peritos tasadores en Barcelona: tasación gratuita a domicilio, compra directa de antigüedades y lotes de herencias en Cataluña y toda España.',
+      'Anticuarios a domicilio en Barcelona y toda España: tasación gratuita en su casa, compra directa de antigüedades y lotes de herencias con pago por transferencia.',
     image: abs('/img/og-casa-bellver.jpg'),
     logo: abs('/favicon.svg'),
     ...(site.email ? { email: site.email } : {}),
     ...(site.phone ? { telephone: site.phone } : {}),
     address: {
       '@type': 'PostalAddress',
-      addressLocality: site.address.locality,
-      addressRegion: site.address.region,
-      addressCountry: site.address.country,
+      streetAddress: site.owner.street,
+      postalCode: site.owner.postalCode,
+      addressLocality: site.owner.locality,
+      addressCountry: site.owner.country,
     },
     areaServed: site.areaServed.map((n) => ({ '@type': 'Place', name: n })),
-    geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
     knowsAbout: [
-      'Tasación de antigüedades', 'Peritaje de obras de arte', 'Mobiliario de época', 'Arte modernista catalán',
+      'Tasación de antigüedades', 'Tasación de obras de arte', 'Mobiliario de época', 'Arte modernista catalán',
       'Relojería antigua', 'Monedas y billetes de colección', 'Peletería y abrigos de piel', 'Joyas antiguas', 'Porcelana y cerámica', 'Valoración de herencias',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Servicios del despacho',
+      name: 'Servicios a domicilio',
       itemListElement: [
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tasación gratuita de antigüedades a domicilio' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Compra directa de antigüedades y lotes de herencias' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Peritaje y valoración de obras de arte' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tasación y valoración de obras de arte' } },
       ],
     },
   };
@@ -71,7 +71,7 @@ function header(path) {
   <div class="wrap header__bar">
     <a class="brand" href="/" aria-label="${esc(site.name)} — inicio">
       <svg class="brand__mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 28V12h8.2c3.4 0 5.3 1.7 5.3 4.3 0 1.9-1.1 3.2-2.9 3.8 2.4.5 3.9 2 3.9 4.3 0 3-2.3 3.6-5.9 3.6H12Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-      <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios · Tasadores · Barcelona</span></span>
+      <span class="brand__text"><span class="brand__name">${esc(site.name)}</span><span class="brand__sub">Anticuarios a domicilio · España</span></span>
     </a>
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
     ${path === '/gracias/' ? '' : '<a class="btn btn--primary btn--sm header__cta" href="#solicitar"><span>Tasación gratuita</span></a>'}
@@ -89,12 +89,12 @@ function footer(path) {
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <p class="footer__name">${esc(site.name)}</p>
-      <p>Despacho independiente de anticuarios y peritos tasadores en ${esc(site.address.district)}, ${esc(site.address.locality)}. Trabajamos en Cataluña y nos desplazamos por toda España.</p>
-      <p class="footer__ca">Antiquaris i taxadors d'art · Barcelona</p>
-      <p class="footer__pin">${icon('pin', 18)}<span>${esc(site.address.district)}, ${esc(site.address.locality)}</span></p>
+      <p>Anticuarios a domicilio en Barcelona y toda España: nos desplazamos a su casa para tasar y comprar antigüedades. Sin local de atención al público.</p>
+      <p class="footer__ca">Antiquaris a domicili · Barcelona i tot Espanya</p>
+      <p class="footer__pin">${icon('pin', 18)}<span>Servicio a domicilio, sin local abierto al público</span></p>
     </div>
     <div>
-      <p class="footer__h">El despacho</p>
+      <p class="footer__h">Servicios</p>
       <ul>
         <li><a href="/tasacion-antiguedades-barcelona/">Tasación a domicilio</a></li>
         <li><a href="/compra-herencias-cataluna/">Compra de herencias</a></li>
@@ -103,11 +103,11 @@ function footer(path) {
         <li><a href="/abrigos-pieles-antiguos-barcelona/">Pieles y abrigos de piel</a></li>
         <li><a href="/joyas-antiguas-barcelona/">Joyas antiguas</a></li>
         <li><a href="/guia-tasacion-herencias/">Guía de herencias</a></li>
-        <li><a href="/despacho/">Sobre el despacho</a></li>
+        <li><a href="/despacho/">Quiénes somos</a></li>
       </ul>
     </div>
     <div>
-      <p class="footer__h">Dónde trabajamos</p>
+      <p class="footer__h">Zonas de desplazamiento</p>
       <ul>
         <li><a href="/zonas/#barcelona">Barcelona ciudad</a></li>
         <li><a href="/zonas/#costa">Maresme y Costa Brava</a></li>
@@ -127,7 +127,7 @@ function footer(path) {
     </div>
   </div>
   <div class="wrap footer__base">
-    <p>© ${new Date().getFullYear()} ${esc(site.name)}. Barcelona.</p>
+    <p>© ${new Date().getFullYear()} ${esc(site.owner.name)}, ${esc(site.owner.form)} · ${esc(site.name)}</p>
     <p class="credit">Fotografías de <a href="/creditos-fotograficos/">Wikimedia Commons con licencia libre</a>; autoría y licencias detalladas en la página de créditos.</p>
   </div>
 </footer>`;
@@ -161,7 +161,7 @@ export function page({ path, title, description, body, schema = [], ogImage = '/
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${abs(ogImage)}">
-<meta property="og:image:alt" content="Interior luminoso de un despacho de anticuarios con mobiliario de época">
+<meta property="og:image:alt" content="Interior luminoso con mobiliario de época y lámparas antiguas">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>

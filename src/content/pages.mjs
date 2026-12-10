@@ -22,15 +22,15 @@ const serviceSchema = (name, description, path) => ({
 /* Preguntas frecuentes (compartidas entre páginas)                    */
 /* ------------------------------------------------------------------ */
 const faqHome = [
-  { q: '¿La tasación a domicilio tiene algún coste?', a: 'No. La visita y la tasación orientativa son gratuitas y sin compromiso, en Barcelona, en Cataluña y en el resto de España. Solo si necesita un informe pericial escrito y firmado (para notaría, seguros o un reparto de herencia) acordamos antes el precio del informe.' },
-  { q: '¿Compran las piezas directamente?', a: 'Sí. Somos compradores directos: si la pieza o el lote nos interesan, le hacemos una oferta por escrito y, si la acepta, pagamos al contado y nos encargamos de la retirada. Si prefiere vender por otra vía, la valoración sigue siendo suya.' },
+  { q: '¿La tasación a domicilio tiene algún coste?', a: 'No. La visita y la tasación orientativa son gratuitas y sin compromiso, en Barcelona, en Cataluña y en el resto de España. Solo si necesita un informe de tasación escrito y firmado (para notaría, seguros o un reparto de herencia) acordamos antes el precio del informe.' },
+  { q: '¿Compran las piezas directamente?', a: 'Sí. Somos compradores directos: si la pieza o el lote nos interesan, le hacemos una oferta por escrito y, si la acepta, pagamos por transferencia y nos encargamos de la retirada. Si prefiere vender por otra vía, la valoración sigue siendo suya.' },
   { q: '¿Qué antigüedades compran?', a: 'Mobiliario de época, arte modernista, pintura, escultura, joyas antiguas, monedas y billetes de colección, pieles y abrigos de piel, porcelana, relojería, alfombras, espejos, lámparas y objetos de colección. En una herencia nos interesa el conjunto, también las piezas modestas que acompañan a las importantes.' },
   { q: '¿Puedo pedir una primera opinión solo con fotografías?', a: 'Sí. Envíenos fotografías de conjunto y de cada pieza con una referencia de tamaño y le damos una primera orientación. La visita a domicilio sirve para confirmar autenticidad, estado y valor.' },
   { q: '¿Trabajan fuera de Barcelona ciudad?', a: 'Sí. Trabajamos en toda Cataluña —Maresme, Costa Brava, Vallès, Sitges y Penedès, Girona, Tarragona y Lleida— y nos desplazamos por toda España: Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y el resto del territorio. Para lotes de cierta entidad, el desplazamiento no tiene coste.' },
 ];
 
 const faqTasacion = [
-  { q: '¿En qué se diferencia una tasación orientativa de un informe pericial?', a: 'La tasación orientativa es una opinión de valor de mercado, rápida y gratuita. El informe pericial es un documento escrito, firmado y fundamentado, con descripción, estado, atribución y valor, pensado para notarías, aseguradoras, particiones de herencia o procedimientos con terceros.' },
+  { q: '¿En qué se diferencia una tasación orientativa de un informe de tasación escrito?', a: 'La tasación orientativa es una opinión de valor de mercado, rápida y gratuita. El informe de tasación escrito es un documento, firmado y fundamentado, con descripción, estado, atribución y valor, pensado para notarías, aseguradoras, particiones de herencia o procedimientos con terceros.' },
   { q: '¿Qué debo preparar antes de la visita?', a: 'Reúna las piezas en una zona accesible si es posible y localice cualquier documentación: facturas, certificados, etiquetas de galerías, fotografías antiguas o recuerdos familiares sobre su procedencia. No limpie ni restaure nada antes de la visita: una limpieza mal hecha puede restar valor.' },
   { q: '¿Cuánto tarda la visita?', a: 'Depende del número de piezas. Para unas pocas obras, entre una y dos horas; para una vivienda completa, una jornada o varias visitas. Se lo indicamos al concertar la cita.' },
   { q: '¿Valoran piezas que no sean antiguas?', a: 'Valoramos también diseño del siglo XX, arte moderno y objetos de colección con mercado. Si algo queda fuera de nuestra especialidad, se lo decimos con claridad y, cuando es posible, le orientamos hacia el especialista adecuado.' },
@@ -41,7 +41,7 @@ const faqHerencias = [
   { q: '¿Cómo se fija el precio de un lote?', a: 'Valoramos cada pieza por separado según atribución, época, estado y demanda actual, y a partir de ahí ofrecemos un precio global por el lote que se le entrega por escrito. Puede aceptarlo, discutirlo o rechazarlo sin ningún compromiso.' },
   { q: '¿Necesito el acuerdo de todos los herederos?', a: 'Para vender, deben estar de acuerdo todos los titulares de los bienes. Podemos tratar con todos ellos a la vez, o con quien designen, y dejar por escrito qué se compra y a qué precio.' },
   { q: '¿Se encargan de la retirada y el transporte?', a: 'Sí. Si cerramos la compra, organizamos la retirada con embalaje profesional y le dejamos la vivienda despejada en la fecha acordada. Sin coste adicional para usted.' },
-  { q: '¿Ofrecen valoración para el reparto o el impuesto de sucesiones?', a: 'Sí, mediante un informe pericial escrito. Para las cuestiones fiscales concretas le recomendamos contar con su gestor, asesor o notario; nosotros aportamos la valoración técnica de los bienes.' },
+  { q: '¿Ofrecen valoración para el reparto o el impuesto de sucesiones?', a: 'Sí, mediante un informe de tasación escrito. Para las cuestiones fiscales concretas le recomendamos contar con su gestor, asesor o notario; nosotros aportamos la valoración técnica de los bienes.' },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -57,18 +57,18 @@ function home() {
 <section class="hero" data-enter>
   <div class="wrap hero__grid">
     <div class="hero__copy">
-      <p class="eyebrow e1">Despacho independiente · ${esc(site.address.district)}, Barcelona</p>
-      <h1 class="e2">Anticuarios y tasadores de arte en Barcelona: <em>compra directa</em> y valoración de herencias</h1>
+      <p class="eyebrow e1">Servicio a domicilio · Barcelona y toda España</p>
+      <h1 class="e2">Anticuarios a domicilio en Barcelona <em>y toda España</em></h1>
       <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, monedas y billetes de colección, abrigos de piel, joyas antiguas, arte modernista y herencias completas en Barcelona, Cataluña y toda España.</p>
       <div class="actions e4">${ctaMain()}${ctaPhotos()}</div>
       <p class="hero__fact e4">Visita y tasación gratuitas, sin compromiso de venta</p>
     </div>
-    <figure class="hero__media e5">${img('salon-luminoso', { alt: 'Interior luminoso de un anticuario con techos altos, lámparas de época y mobiliario clásico', title: 'Interior luminoso de un despacho de anticuarios con mobiliario de época', sizes: '(max-width:900px) 100vw, 50vw', eager: true })}</figure>
+    <figure class="hero__media e5">${img('salon-luminoso', { alt: 'Interior luminoso de un anticuario con techos altos, lámparas de época y mobiliario clásico', title: 'Interior luminoso con mobiliario de época y lámparas antiguas', sizes: '(max-width:900px) 100vw, 50vw', eager: true })}</figure>
   </div>
 </section>
 
 <section class="statement" aria-label="Nuestra manera de trabajar">
-  <div class="wrap"><p>${stHtml}</p><div class="statement__photo photo">${img('tienda-viajes-antiguos', { alt: 'Gabinete de curiosidades de un anticuario con objetos de viaje, instrumentos y lámparas sobre un fondo azul', title: 'Objetos de colección y antigüedades en un despacho de anticuario', sizes: '(max-width:640px) 100vw, 1240px' })}</div></div>
+  <div class="wrap"><p>${stHtml}</p><div class="statement__photo photo">${img('tienda-viajes-antiguos', { alt: 'Gabinete de curiosidades de un anticuario con objetos de viaje, instrumentos y lámparas sobre un fondo azul', title: 'Objetos de colección y antigüedades en casa de un anticuario', sizes: '(max-width:640px) 100vw, 1240px' })}</div></div>
 </section>
 
 <section class="section" id="servicios">
@@ -77,15 +77,15 @@ function home() {
     <div class="cards">
       <a class="card" href="/tasacion-antiguedades-barcelona/">
         <div class="photo">${img('aparador-tallado', { alt: 'Aparador de nogal tallado de finales del siglo XIX con reloj en la cimera', title: 'Tasación de mobiliario antiguo en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
-        <div class="card__body"><h3>Tasación gratuita a domicilio</h3><p>Vamos a su casa, examinamos cada pieza y le damos una valoración honesta, con o sin informe pericial escrito.</p><span class="card__go">Ver cómo tasamos ${icon('arrow', 18)}</span></div>
+        <div class="card__body"><h3>Tasación gratuita a domicilio</h3><p>Vamos a su casa, examinamos cada pieza y le damos una valoración honesta, con o sin informe de tasación escrito.</p><span class="card__go">Ver cómo tasamos ${icon('arrow', 18)}</span></div>
       </a>
       <a class="card" href="/compra-herencias-cataluna/">
         <div class="photo">${img('armario-vitrina', { alt: 'Armario vitrina de caoba tallada en un pasillo con alfombra roja', title: 'Compra de herencias y lotes de antigüedades en Cataluña', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
-        <div class="card__body"><h3>Compra de herencias y lotes</h3><p>Valoramos la vivienda completa, hacemos una oferta por escrito, pagamos al contado y retiramos las piezas.</p><span class="card__go">Vender una herencia ${icon('arrow', 18)}</span></div>
+        <div class="card__body"><h3>Compra de herencias y lotes</h3><p>Valoramos la vivienda completa, hacemos una oferta por escrito, pagamos por transferencia y retiramos las piezas.</p><span class="card__go">Vender una herencia ${icon('arrow', 18)}</span></div>
       </a>
       <a class="card" href="/especialidades/">
-        <div class="photo">${img('reloj-dorado-pared', { alt: 'Reloj de pared sueco dorado con guirnaldas de laurel tallado', title: 'Peritaje y valoración de relojería y arte antiguo', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
-        <div class="card__body"><h3>Peritaje y valoración de arte</h3><p>Atribución, estado y valor de mercado de pintura, escultura, joyas antiguas, monedas, pieles y objetos de colección.</p><span class="card__go">Ver especialidades ${icon('arrow', 18)}</span></div>
+        <div class="photo">${img('reloj-dorado-pared', { alt: 'Reloj de pared sueco dorado con guirnaldas de laurel tallado', title: 'Tasación y valoración de relojería y arte antiguo', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
+        <div class="card__body"><h3>Tasación y valoración de arte</h3><p>Atribución, estado y valor de mercado de pintura, escultura, joyas antiguas, monedas, pieles y objetos de colección.</p><span class="card__go">Ver especialidades ${icon('arrow', 18)}</span></div>
       </a>
     </div>
   </div>
@@ -111,8 +111,8 @@ function home() {
     <ol class="steps">
       <li class="step"><h3>Nos escribe</h3><p>Cuéntenos qué tiene y envíenos unas fotografías. Le respondemos con una primera orientación.</p></li>
       <li class="step"><h3>Visitamos su casa</h3><p>Concertamos la visita a domicilio en Barcelona o donde esté la herencia. Sin coste.</p></li>
-      <li class="step"><h3>Valoramos por escrito</h3><p>Le entregamos la valoración pieza a pieza y, si lo necesita, un informe pericial firmado.</p></li>
-      <li class="step"><h3>Usted decide</h3><p>Si acepta nuestra oferta, pagamos al contado y retiramos. Si no, no hay ningún compromiso.</p></li>
+      <li class="step"><h3>Valoramos por escrito</h3><p>Le entregamos la valoración pieza a pieza y, si lo necesita, un informe de tasación firmado.</p></li>
+      <li class="step"><h3>Usted decide</h3><p>Si acepta nuestra oferta, pagamos por transferencia y retiramos. Si no, no hay ningún compromiso.</p></li>
     </ol>
   </div>
 </section>
@@ -134,7 +134,7 @@ function home() {
     <div class="split__copy">
       <p class="eyebrow">Barcelona, Cataluña y toda España</p>
       <h2>Vamos a donde <em>estén las piezas</em></h2>
-      <p class="lead">Desde nuestro despacho en L'Eixample nos desplazamos por toda España, con una atención especial a Cataluña, Aragón, la Comunidad Valenciana y el norte peninsular.</p>
+      <p class="lead">Nos desplazamos a su domicilio en toda España, con una atención especial a Cataluña, Aragón, la Comunidad Valenciana y el norte peninsular.</p>
       <ul class="chips" aria-label="Zonas de trabajo">${['L\'Eixample', 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Sitges', 'Girona', 'Tarragona', 'Lleida', 'Aragón', 'Comunidad Valenciana', 'País Vasco', 'Navarra', 'La Rioja', 'Cantabria'].map((z) => `<li>${esc(z)}</li>`).join('')}</ul>
       <div class="actions" style="margin-top:6px">${button('/zonas/', 'Ver todas las zonas', 'ghost', 'pin')}</div>
     </div>
@@ -153,9 +153,9 @@ ${tallyForm()}`;
 
   return {
     path: '/',
-    title: 'Anticuarios y Tasadores de Arte en Barcelona | Casa Bellver',
+    title: 'Anticuarios a Domicilio en Barcelona y España | Casa Bellver',
     description:
-      'Anticuarios y tasadores en Barcelona: tasación gratuita a domicilio y compra de antigüedades, monedas, pieles, joyas y herencias en toda España.',
+      'Anticuarios a domicilio en Barcelona y toda España: tasación gratuita en su casa y compra de antigüedades, monedas, pieles, joyas y herencias.',
     body,
     schema: [faqSchema(faqHome)],
     preloadImg: { key: 'salon-luminoso', w: 900, sizes: '(max-width:900px) 100vw, 50vw' },
@@ -172,7 +172,7 @@ function tasacion() {
 ${pageHero({
   eyebrow: 'Tasación a domicilio',
   h1: 'Tasación de antigüedades en Barcelona, <em>gratuita y a domicilio</em>',
-  lead: 'Peritos tasadores independientes: examinamos sus muebles, cuadros, joyas, relojes, monedas, pieles y objetos de colección en su casa y le damos una valoración honesta, con o sin informe escrito.',
+  lead: 'Tasadores independientes: examinamos sus muebles, cuadros, joyas, relojes, monedas, pieles y objetos de colección en su casa y le damos una valoración honesta, con o sin informe escrito.',
   image: img('aparador-tallado', { alt: 'Aparador de nogal tallado con reloj, ejemplo de mobiliario de época que tasamos a domicilio', title: 'Tasación de mobiliario de época a domicilio en Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Tasación de antigüedades' }],
 })}
@@ -191,7 +191,7 @@ ${pageHero({
       ${[
         'Visita a domicilio sin coste ni compromiso',
         'Valoración de mercado pieza a pieza, explicada con claridad',
-        'Informe pericial escrito y firmado cuando se necesita',
+        'Informe de tasación escrito y firmado cuando se necesita',
         'Oferta de compra directa si la pieza nos interesa',
         'Discreción absoluta con la documentación y el inventario',
       ].map((t) => `<li>${icon('check', 18)}<span>${esc(t)}</span></li>`).join('')}
@@ -210,7 +210,7 @@ ${pageHero({
         <div class="card__body"><h3>Tasación a domicilio</h3><p>Visita presencial, examen directo de cada pieza y valoración de mercado. Gratuita y sin compromiso de venta.</p></div>
       </div>
       <div class="card" style="padding:34px 28px">
-        <div class="card__body"><h3>Informe pericial firmado</h3><p>Documento escrito con descripción, estado, atribución y valor, para notaría, seguros, particiones o reclamaciones. Precio acordado de antemano.</p></div>
+        <div class="card__body"><h3>Informe de tasación firmado</h3><p>Documento escrito con descripción, estado, atribución y valor, para notaría, seguros, particiones o reclamaciones. Precio acordado de antemano.</p></div>
       </div>
     </div>
   </div>
@@ -241,9 +241,9 @@ ${tallyForm({ title: 'Solicite su <em>tasación gratuita</em> en Barcelona' })}`
     path,
     title: 'Tasación de Antigüedades Gratis en Barcelona | Casa Bellver',
     description:
-      'Tasación gratuita a domicilio de antigüedades, joyas, monedas y pieles en Barcelona. Peritos independientes e informe pericial firmado si lo necesita.',
+      'Tasación gratuita a domicilio de antigüedades, joyas, monedas y pieles en Barcelona. Tasadores independientes e informe de tasación firmado si lo necesita.',
     body,
-    schema: [breadcrumbSchema(trail), serviceSchema('Tasación de antigüedades a domicilio en Barcelona', 'Tasación gratuita y peritaje de antigüedades, mobiliario, pintura, joyas antiguas, monedas, pieles y objetos de colección a domicilio en Barcelona y Cataluña.', path), faqSchema(faqTasacion)],
+    schema: [breadcrumbSchema(trail), serviceSchema('Tasación de antigüedades a domicilio en Barcelona', 'Tasación gratuita de antigüedades, mobiliario, pintura, joyas antiguas, monedas, pieles y objetos de colección a domicilio en Barcelona y Cataluña.', path), faqSchema(faqTasacion)],
     preloadImg: { key: 'aparador-tallado', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
   };
 }
@@ -258,7 +258,7 @@ function herencias() {
 ${pageHero({
   eyebrow: 'Herencias y lotes completos',
   h1: 'Compra de herencias y antigüedades <em>en Barcelona y Cataluña</em>',
-  lead: 'Valoramos la vivienda entera, le hacemos una oferta por escrito, pagamos al contado y retiramos las piezas. Con tiempo, tacto y total discreción.',
+  lead: 'Valoramos la vivienda entera, le hacemos una oferta por escrito, pagamos por transferencia y retiramos las piezas. Con tiempo, tacto y total discreción.',
   image: img('armario-vitrina', { alt: 'Armario vitrina de caoba tallada y alfombra roja en una casa señorial', title: 'Compra de herencias con mobiliario de época en Cataluña', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Compra de herencias' }],
 })}
@@ -285,7 +285,7 @@ ${pageHero({
       <li class="step"><h3>Primera conversación</h3><p>Escuchamos qué ha pasado, qué quiere conservar la familia y qué desea vender.</p></li>
       <li class="step"><h3>Visita e inventario</h3><p>Recorremos la casa, fotografiamos y catalogamos cada pieza de interés.</p></li>
       <li class="step"><h3>Oferta por escrito</h3><p>Le entregamos un precio por el lote, desglosado y sin presiones. Puede pensarlo con calma.</p></li>
-      <li class="step"><h3>Pago y retirada</h3><p>Pago al contado y retirada con embalaje profesional en la fecha que acordemos.</p></li>
+      <li class="step"><h3>Pago y retirada</h3><p>Pago por transferencia y retirada con embalaje profesional en la fecha que acordemos.</p></li>
     </ol>
   </div>
 </section>
@@ -321,9 +321,9 @@ ${tallyForm({ title: 'Cuéntenos <em>su herencia</em>, sin compromiso' })}`;
     path,
     title: 'Compra de Herencias y Antigüedades en Cataluña | Casa Bellver',
     description:
-      'Compramos herencias y lotes de antigüedades en Barcelona, Cataluña y toda España: valoración por escrito, pago al contado y retirada incluida.',
+      'Compramos herencias y lotes de antigüedades en Barcelona, Cataluña y toda España: valoración por escrito, pago por transferencia y retirada incluida.',
     body,
-    schema: [breadcrumbSchema(trail), serviceSchema('Compra de herencias y lotes de antigüedades en Cataluña', 'Valoración, oferta por escrito, pago al contado y retirada de herencias y lotes de antigüedades en Barcelona y toda Cataluña.', path), faqSchema(faqHerencias)],
+    schema: [breadcrumbSchema(trail), serviceSchema('Compra de herencias y lotes de antigüedades en Cataluña', 'Valoración, oferta por escrito, pago por transferencia y retirada de herencias y lotes de antigüedades en Barcelona y toda Cataluña.', path), faqSchema(faqHerencias)],
     preloadImg: { key: 'armario-vitrina', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
   };
 }
@@ -406,7 +406,7 @@ function zonas() {
 ${pageHero({
   eyebrow: 'Cobertura en toda España',
   h1: 'Tasadores y anticuarios <em>en Barcelona, Cataluña y toda España</em>',
-  lead: 'Desde nuestro despacho en L\'Eixample visitamos domicilios en Barcelona y Cataluña, y nos desplazamos a Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y al resto de España.',
+  lead: 'Visitamos domicilios en Barcelona y Cataluña, y nos desplazamos a Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y al resto de España.',
   image: img('tejados-eixample', { alt: 'Azoteas y fachadas del Eixample de Barcelona vistas desde lo alto', title: 'Tasación de antigüedades en los barrios de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Zonas' }],
 })}
@@ -472,7 +472,7 @@ ${pageHero({
   <div class="wrap article">
     <nav class="toc" aria-label="Índice de la guía"><p>En esta guía</p>
       <a href="#inventario">1. Inventariar sin tocar</a>
-      <a href="#valorar">2. Valorar con un perito</a>
+      <a href="#valorar">2. Valorar con un tasador</a>
       <a href="#decidir">3. Decidir qué se hace</a>
       <a href="#documentar">4. Documentar el reparto</a>
       <a href="#errores">5. Errores frecuentes</a>
@@ -483,13 +483,13 @@ ${pageHero({
       <ul><li>Incluya detalles: marcas, firmas, sellos, etiquetas o numeración en la parte trasera.</li><li>Ponga una referencia de tamaño: una regla o un objeto conocido.</li><li>Anote lo que la familia sepa sobre cada pieza: quién la compró, cuándo, dónde.</li></ul>
       <div class="callout"><strong>No restaure ni limpie.</strong> Las pátinas, los barnices originales y hasta el polvo forman parte del valor de muchas antigüedades.</div>
 
-      <h2 id="valorar">2. Valorar con un perito</h2>
-      <p>Una valoración de mercado la hace un anticuario o tasador con conocimiento de la categoría. Si el objetivo es repartir, vender o declarar, conviene pedir un informe pericial escrito: describe cada pieza, su estado y su valor, y puede presentarse ante notaría, aseguradoras o terceros.</p>
+      <h2 id="valorar">2. Valorar con un tasador</h2>
+      <p>Una valoración de mercado la hace un anticuario o tasador con conocimiento de la categoría. Si el objetivo es repartir, vender o declarar, conviene pedir un informe de tasación escrito: describe cada pieza, su estado y su valor, y puede presentarse ante notaría, aseguradoras o terceros.</p>
       <p>Pida siempre más de una opinión cuando haya piezas importantes, y desconfíe de quien le ofrece un precio global sin haber visto cada objeto.</p>
 
       <h2 id="decidir">3. Decidir qué se hace</h2>
       <p>Con la valoración en la mano, la familia puede conservar, repartir, donar, vender o subastar. No hay una respuesta única: depende del valor de cada pieza, de los gastos de retirada y de lo que desee cada heredero.</p>
-      <ul><li><strong>Conservar o repartir</strong> lo que tiene valor sentimental.</li><li><strong>Vender a un comprador directo</strong> si busca rapidez, pago al contado y retirada incluida.</li><li><strong>Subastar</strong> las piezas excepcionales, que pueden alcanzar más valor en una sala especializada.</li></ul>
+      <ul><li><strong>Conservar o repartir</strong> lo que tiene valor sentimental.</li><li><strong>Vender a un comprador directo</strong> si busca rapidez, pago por transferencia y retirada incluida.</li><li><strong>Subastar</strong> las piezas excepcionales, que pueden alcanzar más valor en una sala especializada.</li></ul>
 
       <h2 id="documentar">4. Documentar el reparto</h2>
       <p>Si hay varios herederos, deje por escrito qué se vende, a quién y a qué precio, con el acuerdo de todos los titulares. Para las cuestiones fiscales —el impuesto de sucesiones, la valoración de bienes o los plazos— consulte con su gestor, asesor o notario: nosotros aportamos la valoración técnica de los bienes, no el asesoramiento fiscal.</p>
@@ -518,7 +518,7 @@ ${tallyForm({ title: '¿Necesita ayuda <em>con una herencia</em>?' })}`;
     path,
     title: 'Guía: Cómo Tasar una Herencia con Antigüedades | Casa Bellver',
     description:
-      'Guía práctica para tasar una herencia con antigüedades en Cataluña: inventario, valoración pericial, venta y reparto, con los errores más habituales.',
+      'Guía práctica para tasar una herencia con antigüedades en Cataluña: inventario, valoración de tasación, venta y reparto, con los errores más habituales.',
     body,
     schema: [breadcrumbSchema(trail), article],
     type: 'article',
@@ -527,25 +527,25 @@ ${tallyForm({ title: '¿Necesita ayuda <em>con una herencia</em>?' })}`;
 }
 
 /* ------------------------------------------------------------------ */
-/* El despacho                                                         */
+/* Quiénes somos                                                       */
 /* ------------------------------------------------------------------ */
 function despacho() {
   const path = '/despacho/';
-  const trail = [{ href: '/', label: 'Inicio' }, { href: path, label: 'El despacho' }];
+  const trail = [{ href: '/', label: 'Inicio' }, { href: path, label: 'Quiénes somos' }];
   const body = `
 ${pageHero({
   eyebrow: 'Sobre Casa Bellver',
-  h1: 'Un despacho independiente de <em>anticuarios y peritos tasadores</em> en Barcelona',
-  lead: 'Somos un despacho de tamaño humano, con sede en L\'Eixample: sin intermediarios, sin escaparates publicitarios y con una persona de referencia para cada cliente.',
-  image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa de caja tallada con esfera dorada sobre fondo oscuro', title: 'Relojería antigua en nuestro despacho de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
-  crumbs: [{ href: path, label: 'El despacho' }],
+  h1: 'Quiénes somos: <em>anticuarios a domicilio</em> en Barcelona y toda España',
+  lead: 'Somos un equipo de anticuarios independientes que va a su casa: sin intermediarios, sin local ni escaparates y con una persona de referencia para cada cliente.',
+  image: img('reloj-sobremesa-tallado', { alt: 'Reloj de sobremesa de caja tallada con esfera dorada sobre fondo oscuro', title: 'Relojería antigua de caja tallada y esfera dorada', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  crumbs: [{ href: path, label: 'Quiénes somos' }],
 })}
 
 <section class="section section--paper">
   <div class="wrap split">
     <div class="split__copy">
       <p class="eyebrow">Nuestra manera de trabajar</p>
-      <h2>Rigor de perito, <em>trato de despacho familiar</em></h2>
+      <h2>Rigor de tasador, <em>trato cercano y a domicilio</em></h2>
       <div class="prose">
         <p>Casa Bellver nace de una idea sencilla: quien tiene antigüedades en casa merece un interlocutor serio, que no tenga prisa y que sepa explicar cada cifra. Valoramos, compramos y, si lo prefiere, le orientamos hacia otra vía de venta.</p>
         <p>Trabajamos con tres principios: <strong>honestidad</strong> en la valoración, <strong>claridad</strong> en la oferta y <strong>discreción</strong> con todo lo que vemos en su casa.</p>
@@ -573,9 +573,9 @@ ${tallyForm({ title: 'Hablemos <em>de sus piezas</em>' })}`;
 
   return {
     path,
-    title: 'El Despacho: Anticuarios y Peritos Tasadores | Casa Bellver',
+    title: 'Quiénes Somos: Anticuarios a Domicilio | Casa Bellver',
     description:
-      'Conozca Casa Bellver, despacho independiente de anticuarios y peritos tasadores en L\'Eixample, Barcelona. Honestidad, claridad y discreción en cada tasación.',
+      'Conozca Casa Bellver: anticuarios independientes que tasan y compran a domicilio en Barcelona y toda España, con honestidad, claridad y discreción.',
     body,
     schema: [breadcrumbSchema(trail)],
     preloadImg: { key: 'reloj-sobremesa-tallado', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
@@ -621,11 +621,11 @@ function creditos() {
   const body = `
 <section class="section">
   <div class="wrap">
-    <header class="shead"><p class="eyebrow">Créditos</p><h1 style="font-size:clamp(2.2rem,4.5vw,3.6rem)">Créditos <em>fotográficos</em></h1><p class="lead">Las fotografías proceden de Wikimedia Commons y se usan bajo sus licencias libres. Las imágenes ilustran categorías de piezas y de interiores; serán sustituidas por fotografías propias del despacho.</p></header>
+    <header class="shead"><p class="eyebrow">Créditos</p><h1 style="font-size:clamp(2.2rem,4.5vw,3.6rem)">Créditos <em>fotográficos</em></h1><p class="lead">Las fotografías proceden de Wikimedia Commons y se usan bajo sus licencias libres. Las imágenes ilustran categorías de piezas y de interiores; serán sustituidas por fotografías propias.</p></header>
     <div class="credits-wrap"><table class="credits"><thead><tr><th scope="col">Archivo</th><th scope="col">Autoría</th><th scope="col">Licencia</th></tr></thead><tbody>${rows}</tbody></table></div>
   </div>
 </section>`;
-  return { path, title: 'Créditos Fotográficos y Licencias de Imágenes | Casa Bellver', description: 'Autoría y licencias de las fotografías de Wikimedia Commons utilizadas en el sitio web de Casa Bellver, anticuarios y tasadores en Barcelona.', body, noindex: true };
+  return { path, title: 'Créditos Fotográficos y Licencias de Imágenes | Casa Bellver', description: 'Autoría y licencias de las fotografías de Wikimedia Commons utilizadas en el sitio web de Casa Bellver, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
 }
 
 function legal() {
@@ -635,7 +635,18 @@ function legal() {
   <div class="wrap"><div class="prose" style="margin-inline:auto">
     <p class="eyebrow">Información legal</p>
     <h1 style="font-size:clamp(2.2rem,4.5vw,3.6rem);margin:18px 0 28px">Aviso legal y <em>privacidad</em></h1>
-    <p><strong>Titular:</strong> Casa Bellver — despacho de anticuarios y tasadores, ${esc(site.address.district)}, ${esc(site.address.locality)}. <em>Datos identificativos completos (razón social, NIF y domicilio) pendientes de incorporar por el titular antes de la publicación.</em></p>
+    <h2>Titular del sitio web</h2>
+    <p>En cumplimiento del artículo 10 de la Ley 34/2002 (LSSI-CE), se informa de que el titular de este sitio web es:</p>
+    <ul>
+      <li><strong>Titular:</strong> ${esc(site.owner.name)}, ${esc(site.owner.form)} (nombre comercial: ${esc(site.name)})</li>
+      <li><strong>SIREN:</strong> ${esc(site.owner.siren)}</li>
+      <li><strong>SIRET:</strong> ${esc(site.owner.siret)}</li>
+      <li><strong>IVA intracomunitario:</strong> ${esc(site.owner.vat)}</li>
+      <li><strong>Domicilio:</strong> ${esc(site.owner.street)}, ${esc(site.owner.postalCode)} ${esc(site.owner.locality)} (${esc(site.owner.countryName)})</li>
+      <li><strong>Correo electrónico:</strong> <a href="mailto:${esc(site.owner.email)}">${esc(site.owner.email)}</a></li>
+      <li><strong>Alojamiento web:</strong> ${esc(site.owner.host)}</li>
+    </ul>
+    <p>Esta es la única dirección asociada al sitio. Casa Bellver no dispone de local ni oficina abierta al público en España: la actividad se presta mediante visitas a domicilio previamente concertadas.</p>
     <h2>Privacidad</h2>
     <p>Los datos que usted facilite mediante el formulario de contacto se utilizarán exclusivamente para responder a su solicitud de tasación o compra. El formulario está gestionado por Tally (tally.so). No cedemos sus datos a terceros ni los usamos con fines publicitarios.</p>
     <h2>Cookies</h2>
@@ -644,7 +655,7 @@ function legal() {
     <p>Los textos y el diseño son propiedad del titular. Las fotografías proceden de Wikimedia Commons con licencias libres; consulte los <a href="/creditos-fotograficos/">créditos fotográficos</a>.</p>
   </div></div>
 </section>`;
-  return { path, title: 'Aviso Legal, Privacidad y Cookies del Sitio | Casa Bellver', description: 'Aviso legal, política de privacidad y uso de cookies del sitio web de Casa Bellver, despacho de anticuarios y tasadores de arte en Barcelona.', body, noindex: true };
+  return { path, title: 'Aviso Legal, Privacidad y Cookies del Sitio | Casa Bellver', description: 'Aviso legal, política de privacidad y uso de cookies del sitio web de Casa Bellver, anticuarios a domicilio en Barcelona y toda España.', body, noindex: true };
 }
 
 function notFound() {
@@ -753,10 +764,10 @@ const monedas = () => categoryPage({
 const pieles = () => categoryPage({
   path: '/abrigos-pieles-antiguos-barcelona/', crumb: 'Pieles y abrigos de piel',
   title: 'Compra de Abrigos de Piel en Barcelona | Casa Bellver',
-  description: 'Compramos y tasamos abrigos de piel vintage, estolas y peletería antigua en Barcelona y Cataluña. Visita gratuita a domicilio, trato discreto y pago al contado.',
+  description: 'Compramos y tasamos abrigos de piel vintage y peletería antigua en Barcelona y Cataluña. Visita gratuita a domicilio y pago por transferencia.',
   eyebrow: 'Peletería de época',
   h1: 'Compra y tasación de abrigos de piel <em>y pieles antiguas en Barcelona</em>',
-  lead: 'Valoramos y compramos abrigos de piel vintage, estolas, capas y peletería antigua. Tasación gratuita a domicilio, con total discreción y pago al contado.',
+  lead: 'Valoramos y compramos abrigos de piel vintage, estolas, capas y peletería antigua. Tasación gratuita a domicilio, con total discreción y pago por transferencia.',
   hero: { key: 'abrigos-piel-percha', alt: 'Abrigos de piel de varios tonos colgados en una percha', title: 'Abrigos de piel y peletería de época' },
   split: { eyebrow: 'Cómo se valora', h2: 'Qué mira un <em>peletero</em> en cada abrigo', prose: [
     'El valor de un abrigo de piel depende de la <strong>calidad de la piel</strong>, de su confección y de la casa que lo hizo, de la talla, del estado del forro y de la demanda actual. Los abrigos bien guardados, en armario ventilado, conservan mucho mejor su valor.',

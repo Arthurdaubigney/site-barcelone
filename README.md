@@ -21,7 +21,7 @@ Todo se configura en `src/site.config.mjs`:
 3. En Tally, **Settings → Redirect on completion**, apuntar a `https://<su-dominio>/gracias/` (página de confirmación, `noindex`).
 4. `email` / `phone`: opcionales; se incorporan al JSON-LD cuando existan.
 4. Completar el aviso legal (`src/content/pages.mjs`, función `legal`) con razón social y NIF.
-5. Sustituir las fotografías de Wikimedia Commons (stand-ins, ver `/creditos-fotograficos/`) por fotografías propias del despacho.
+5. Sustituir las fotografías de Wikimedia Commons (stand-ins, ver `/creditos-fotograficos/`) por fotografías propias.
 
 ## Estructura
 
