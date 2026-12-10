@@ -33,6 +33,7 @@ export const site = {
   areaServed: [
     'Barcelona', "L'Eixample", 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Sitges',
     'Girona', 'Tarragona', 'Lleida', 'Maresme', 'Costa Brava', 'Vallès', 'Penedès',
+    'Aragón', 'Zaragoza', 'Comunidad Valenciana', 'Valencia', 'Alicante', 'País Vasco', 'Navarra', 'La Rioja', 'Cantabria', 'España',
   ],
 
   mainCta: 'Solicitar visita y tasación gratuita',

@@ -12,7 +12,7 @@ export function businessSchema() {
     alternateName: `${site.name} Antigüedades`,
     url: abs('/'),
     description:
-      'Despacho independiente de anticuarios y peritos tasadores en Barcelona: tasación gratuita a domicilio, compra directa de antigüedades y lotes de herencias en toda Cataluña.',
+      'Despacho independiente de anticuarios y peritos tasadores en Barcelona: tasación gratuita a domicilio, compra directa de antigüedades y lotes de herencias en Cataluña y toda España.',
     image: abs('/img/og-casa-bellver.jpg'),
     logo: abs('/favicon.svg'),
     ...(site.email ? { email: site.email } : {}),
@@ -89,7 +89,7 @@ function footer() {
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <p class="footer__name">${esc(site.name)}</p>
-      <p>Despacho independiente de anticuarios y peritos tasadores en ${esc(site.address.district)}, ${esc(site.address.locality)}. Trabajamos en toda Cataluña.</p>
+      <p>Despacho independiente de anticuarios y peritos tasadores en ${esc(site.address.district)}, ${esc(site.address.locality)}. Trabajamos en Cataluña y nos desplazamos por toda España.</p>
       <p class="footer__pin">${icon('pin', 18)}<span>${esc(site.address.district)}, ${esc(site.address.locality)}</span></p>
     </div>
     <div>
@@ -112,6 +112,8 @@ function footer() {
         <li><a href="/zonas/#costa">Maresme y Costa Brava</a></li>
         <li><a href="/zonas/#sitges">Sitges y Penedès</a></li>
         <li><a href="/zonas/#girona">Girona, Tarragona y Lleida</a></li>
+        <li><a href="/zonas/#aragon">Aragón y Valencia</a></li>
+        <li><a href="/zonas/#espana">Norte y toda España</a></li>
       </ul>
     </div>
     <div>

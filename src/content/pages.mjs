@@ -14,7 +14,7 @@ const serviceSchema = (name, description, path) => ({
   description,
   url: abs(path),
   provider: { '@id': abs('/#negocio') },
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Cataluña' }, { '@type': 'City', name: 'Barcelona' }],
+  areaServed: [{ '@type': 'City', name: 'Barcelona' }, { '@type': 'AdministrativeArea', name: 'Cataluña' }, { '@type': 'Country', name: 'España' }],
   availableChannel: { '@type': 'ServiceChannel', serviceUrl: abs(path + '#solicitar') },
 });
 
@@ -22,11 +22,11 @@ const serviceSchema = (name, description, path) => ({
 /* Preguntas frecuentes (compartidas entre páginas)                    */
 /* ------------------------------------------------------------------ */
 const faqHome = [
-  { q: '¿La tasación a domicilio tiene algún coste?', a: 'No. La visita y la tasación orientativa son gratuitas y sin compromiso, en Barcelona y en el resto de Cataluña. Solo si necesita un informe pericial escrito y firmado (para notaría, seguros o un reparto de herencia) acordamos antes el precio del informe.' },
+  { q: '¿La tasación a domicilio tiene algún coste?', a: 'No. La visita y la tasación orientativa son gratuitas y sin compromiso, en Barcelona, en Cataluña y en el resto de España. Solo si necesita un informe pericial escrito y firmado (para notaría, seguros o un reparto de herencia) acordamos antes el precio del informe.' },
   { q: '¿Compran las piezas directamente?', a: 'Sí. Somos compradores directos: si la pieza o el lote nos interesan, le hacemos una oferta por escrito y, si la acepta, pagamos al contado y nos encargamos de la retirada. Si prefiere vender por otra vía, la valoración sigue siendo suya.' },
   { q: '¿Qué antigüedades compran?', a: 'Mobiliario de época, arte modernista, pintura, escultura, joyas antiguas, monedas y billetes de colección, pieles y abrigos de piel, porcelana, relojería, alfombras, espejos, lámparas y objetos de colección. En una herencia nos interesa el conjunto, también las piezas modestas que acompañan a las importantes.' },
   { q: '¿Puedo pedir una primera opinión solo con fotografías?', a: 'Sí. Envíenos fotografías de conjunto y de cada pieza con una referencia de tamaño y le damos una primera orientación. La visita a domicilio sirve para confirmar autenticidad, estado y valor.' },
-  { q: '¿Trabajan fuera de Barcelona ciudad?', a: 'Sí, en toda Cataluña: Maresme, Costa Brava, Vallès, Sitges y Penedès, Girona, Tarragona y Lleida. Cuando hay un lote de cierta entidad, nos desplazamos sin coste.' },
+  { q: '¿Trabajan fuera de Barcelona ciudad?', a: 'Sí. Trabajamos en toda Cataluña —Maresme, Costa Brava, Vallès, Sitges y Penedès, Girona, Tarragona y Lleida— y nos desplazamos por toda España: Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y el resto del territorio. Para lotes de cierta entidad, el desplazamiento no tiene coste.' },
 ];
 
 const faqTasacion = [
@@ -59,7 +59,7 @@ function home() {
     <div class="hero__copy">
       <p class="eyebrow e1">Despacho independiente · ${esc(site.address.district)}, Barcelona</p>
       <h1 class="e2">Anticuarios y tasadores de arte en Barcelona: <em>compra directa</em> y valoración de herencias</h1>
-      <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, monedas y billetes de colección, abrigos de piel, joyas antiguas, arte modernista y herencias completas en Barcelona y toda Cataluña.</p>
+      <p class="lead e3">Tasamos a domicilio sin coste y compramos antigüedades, monedas y billetes de colección, abrigos de piel, joyas antiguas, arte modernista y herencias completas en Barcelona, Cataluña y toda España.</p>
       <div class="actions e4">${ctaMain()}${ctaPhotos()}</div>
       <p class="hero__fact e4">Visita y tasación gratuitas, sin compromiso de venta</p>
     </div>
@@ -132,10 +132,10 @@ function home() {
 <section class="section section--paper" id="zonas">
   <div class="wrap split split--flip">
     <div class="split__copy">
-      <p class="eyebrow">Barcelona y toda Cataluña</p>
+      <p class="eyebrow">Barcelona, Cataluña y toda España</p>
       <h2>Vamos a donde <em>estén las piezas</em></h2>
-      <p class="lead">Desde nuestro despacho en L'Eixample nos desplazamos por todo el territorio, sin coste de desplazamiento para la visita de tasación.</p>
-      <ul class="chips" aria-label="Zonas de trabajo">${['L\'Eixample', 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Ciutat Vella', 'Maresme', 'Costa Brava', 'Sitges', 'Girona', 'Tarragona', 'Lleida'].map((z) => `<li>${esc(z)}</li>`).join('')}</ul>
+      <p class="lead">Desde nuestro despacho en L'Eixample nos desplazamos por toda España, con una atención especial a Cataluña, Aragón, la Comunidad Valenciana y el norte peninsular.</p>
+      <ul class="chips" aria-label="Zonas de trabajo">${['L\'Eixample', 'Sarrià-Sant Gervasi', 'Pedralbes', 'Gràcia', 'Sitges', 'Girona', 'Tarragona', 'Lleida', 'Aragón', 'Comunidad Valenciana', 'País Vasco', 'Navarra', 'La Rioja', 'Cantabria'].map((z) => `<li>${esc(z)}</li>`).join('')}</ul>
       <div class="actions" style="margin-top:6px">${button('/zonas/', 'Ver todas las zonas', 'ghost', 'pin')}</div>
     </div>
     <div class="split__media photo">${img('tejados-eixample', { alt: 'Vista de azoteas y fachadas del Eixample de Barcelona con copas de árboles', title: 'Tasación de antigüedades en el Eixample y toda Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}</div>
@@ -155,7 +155,7 @@ ${tallyForm()}`;
     path: '/',
     title: 'Anticuarios y Tasadores de Arte en Barcelona | Casa Bellver',
     description:
-      'Anticuarios y tasadores en Barcelona: tasación gratuita a domicilio y compra directa de antigüedades, monedas, pieles, joyas antiguas y herencias.',
+      'Anticuarios y tasadores en Barcelona: tasación gratuita a domicilio y compra de antigüedades, monedas, pieles, joyas y herencias en toda España.',
     body,
     schema: [faqSchema(faqHome)],
     preloadImg: { key: 'salon-luminoso', w: 900, sizes: '(max-width:900px) 100vw, 50vw' },
@@ -184,7 +184,7 @@ ${pageHero({
       <h2>Una valoración <em>con criterio</em>, no una cifra al vuelo</h2>
       <div class="prose">
         <p>Una tasación útil responde a tres preguntas: <strong>qué es</strong> la pieza, <strong>en qué estado</strong> está y <strong>cuánto vale hoy</strong> en el mercado. Examinamos construcción, materiales, marcas, firmas y restauraciones, y los contrastamos con ventas recientes y con el interés real de coleccionistas y casas de subastas.</p>
-        <p>Tasamos en toda la ciudad —L'Eixample, Sarrià-Sant Gervasi, Pedralbes, Gràcia o Ciutat Vella— y en el resto de Cataluña.</p>
+        <p>Tasamos en toda la ciudad —L'Eixample, Sarrià-Sant Gervasi, Pedralbes, Gràcia o Ciutat Vella— en el resto de Cataluña y de España.</p>
       </div>
     </div>
     <ul class="ticks">
@@ -321,7 +321,7 @@ ${tallyForm({ title: 'Cuéntenos <em>su herencia</em>, sin compromiso' })}`;
     path,
     title: 'Compra de Herencias y Antigüedades en Cataluña | Casa Bellver',
     description:
-      'Compramos herencias y lotes de antigüedades en Barcelona y toda Cataluña: valoración por escrito, pago al contado, retirada incluida y total discreción.',
+      'Compramos herencias y lotes de antigüedades en Barcelona, Cataluña y toda España: valoración por escrito, pago al contado y retirada incluida.',
     body,
     schema: [breadcrumbSchema(trail), serviceSchema('Compra de herencias y lotes de antigüedades en Cataluña', 'Valoración, oferta por escrito, pago al contado y retirada de herencias y lotes de antigüedades en Barcelona y toda Cataluña.', path), faqSchema(faqHerencias)],
     preloadImg: { key: 'armario-vitrina', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
@@ -397,11 +397,16 @@ function zonas() {
     { id: 'sitges', h: 'Sitges y Penedès', p: 'Villas modernistas y casas señoriales en Sitges, Vilanova i la Geltrú, Vilafranca del Penedès y Sant Sadurní d\'Anoia.' },
     { id: 'girona', h: 'Girona, Tarragona y Lleida', p: 'Pisos, masías y casas de pueblo en las capitales y comarcas: La Garrotxa, Baix Camp, Segrià, Alt Empordà y Terres de l\'Ebre.' },
   ];
+  const regions = [
+    { id: 'aragon', h: 'Aragón', p: 'Zaragoza, Huesca, Teruel y sus comarcas: pisos señoriales, casas de pueblo y masías con mobiliario, arte y colecciones.' },
+    { id: 'valencia', h: 'Comunidad Valenciana', p: 'Valencia, Alicante y Castellón, la costa y el interior: villas, segundas residencias y viviendas heredadas.' },
+    { id: 'norte', h: 'País Vasco, Navarra, La Rioja y Cantabria', p: 'Bilbao, San Sebastián, Vitoria, Pamplona, Logroño y Santander, además de sus comarcas rurales.' },
+  ];
   const body = `
 ${pageHero({
-  eyebrow: 'Cobertura en Cataluña',
-  h1: 'Tasadores y anticuarios <em>en Barcelona y por toda Cataluña</em>',
-  lead: 'Desde nuestro despacho en L\'Eixample visitamos domicilios en Barcelona ciudad, Maresme, Costa Brava, Vallès, Sitges, Penedès, Girona, Tarragona y Lleida.',
+  eyebrow: 'Cobertura en toda España',
+  h1: 'Tasadores y anticuarios <em>en Barcelona, Cataluña y toda España</em>',
+  lead: 'Desde nuestro despacho en L\'Eixample visitamos domicilios en Barcelona y Cataluña, y nos desplazamos a Aragón, la Comunidad Valenciana, el País Vasco, Navarra, La Rioja, Cantabria y al resto de España.',
   image: img('tejados-eixample', { alt: 'Azoteas y fachadas del Eixample de Barcelona vistas desde lo alto', title: 'Tasación de antigüedades en los barrios de Barcelona', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Zonas' }],
 })}
@@ -419,9 +424,18 @@ ${pageHero({
 
 <section class="section">
   <div class="wrap">
-    ${sectionHead('Más allá de la ciudad', 'Una visita <em>donde esté la herencia</em>')}
+    ${sectionHead('Cataluña', 'Una visita <em>donde esté la herencia</em>')}
     <div class="cards">
       ${rest.map((r) => `<div class="card" id="${r.id}" style="padding:34px 28px"><div class="card__body"><h3>${esc(r.h)}</h3><p>${esc(r.p)}</p></div></div>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" id="espana">
+  <div class="wrap">
+    ${sectionHead('Más allá de Cataluña', 'Nos desplazamos <em>por toda España</em>', 'Atendemos con más frecuencia el arco mediterráneo y el norte peninsular, y también viajamos a cualquier otra provincia cuando hay una herencia o una colección que lo merece.')}
+    <div class="cards">
+      ${regions.map((r) => `<div class="card" id="${r.id}" style="padding:34px 28px"><div class="card__body"><h3>${esc(r.h)}</h3><p>${esc(r.p)}</p></div></div>`).join('')}
     </div>
   </div>
 </section>
@@ -430,9 +444,9 @@ ${tallyForm({ title: 'Dígannos <em>dónde está</em> la pieza o la herencia' })
 
   return {
     path,
-    title: 'Zonas: Tasación de Antigüedades en Cataluña | Casa Bellver',
+    title: 'Tasación de Antigüedades en Cataluña y España | Casa Bellver',
     description:
-      'Tasadores de antigüedades en Eixample, Sarrià, Pedralbes, Gràcia, Sitges, Girona, Tarragona y Lleida: visita gratuita a domicilio en toda Cataluña.',
+      'Tasadores de antigüedades en Barcelona y Cataluña, con desplazamiento a Aragón, Valencia, País Vasco, Navarra, La Rioja, Cantabria y toda España.',
     body,
     schema: [breadcrumbSchema(trail)],
     preloadImg: { key: 'tejados-eixample', w: 900, sizes: '(max-width:900px) 100vw, 45vw' },
@@ -581,7 +595,7 @@ function contacto() {
       <nav class="crumbs" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Contacto</li></ol></nav>
       <p class="eyebrow e1">Contacto</p>
       <h1 class="e2">Solicite su visita <em>y tasación gratuita</em> en Barcelona</h1>
-      <p class="lead e3">Cuéntenos qué quiere valorar y le respondemos con una primera orientación. Si procede, concertamos la visita a domicilio en Barcelona o en cualquier punto de Cataluña.</p>
+      <p class="lead e3">Cuéntenos qué quiere valorar y le respondemos con una primera orientación. Si procede, concertamos la visita a domicilio en Barcelona, en cualquier punto de Cataluña o del resto de España.</p>
     </div>
   </div>
 </section>
