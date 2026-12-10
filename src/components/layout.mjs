@@ -127,7 +127,7 @@ function footer(path) {
     </div>
   </div>
   <div class="wrap footer__base">
-    <p>© ${new Date().getFullYear()} ${esc(site.owner.name)}, ${esc(site.owner.form)} · ${esc(site.name)}</p>
+    <p>© ${new Date().getFullYear()} ${esc(site.name)}</p>
     <p class="credit">Fotografías de <a href="/creditos-fotograficos/">Wikimedia Commons con licencia libre</a>; autoría y licencias detalladas en la página de créditos.</p>
   </div>
 </footer>`;
