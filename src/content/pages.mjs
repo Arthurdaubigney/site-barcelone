@@ -68,7 +68,7 @@ function home() {
 </section>
 
 <section class="statement" aria-label="Nuestra manera de trabajar">
-  <div class="wrap"><p>${stHtml}</p><div class="statement__photo photo">${img('tienda-viajes-antiguos', { alt: 'Gabinete de curiosidades de un anticuario con objetos de viaje, instrumentos y lámparas sobre un fondo azul', title: 'Objetos de colección y antigüedades en casa de un anticuario', sizes: '(max-width:640px) 100vw, 1240px' })}</div></div>
+  <div class="wrap"><p>${stHtml}</p><div class="statement__photo photo">${img('tienda-viajes-antiguos', { alt: 'Gran salón señorial con boiserie, espejo, lámpara de cristal y alfombra de época', title: 'Salón señorial con mobiliario y arte de época', sizes: '(max-width:640px) 100vw, 1240px' })}</div></div>
 </section>
 
 <section class="section" id="servicios">
@@ -80,7 +80,7 @@ function home() {
         <div class="card__body"><h3>Tasación gratuita a domicilio</h3><p>Vamos a su casa, examinamos cada pieza y le damos una valoración honesta, con o sin informe de tasación escrito.</p><span class="card__go">Ver cómo tasamos ${icon('arrow', 18)}</span></div>
       </a>
       <a class="card" href="/compra-herencias-cataluna/">
-        <div class="photo">${img('armario-vitrina', { alt: 'Armario vitrina de caoba tallada en un pasillo con alfombra roja', title: 'Compra de herencias y lotes de antigüedades en Cataluña', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
+        <div class="photo">${img('armario-vitrina', { alt: 'Armario de marquetería con motivos florales sobre patas torneadas', title: 'Compra de herencias y lotes de antigüedades en Cataluña', sizes: '(max-width:900px) 100vw, 33vw' })}</div>
         <div class="card__body"><h3>Compra de herencias y lotes</h3><p>Valoramos la vivienda completa, hacemos una oferta por escrito, pagamos por transferencia y retiramos las piezas.</p><span class="card__go">Vender una herencia ${icon('arrow', 18)}</span></div>
       </a>
       <a class="card" href="/especialidades/">
@@ -96,7 +96,7 @@ function home() {
     ${sectionHead('Especialidades', 'Monedas, pieles, joyas <em>y arte de época</em>', 'Conocemos el mercado catalán y el internacional de cada categoría y sabemos a quién interesa cada pieza.')}
     <div class="mosaic">
       <a class="tile tile--a" href="/monedas-billetes-coleccion-barcelona/">${img('monedas-bronce-vitrina', { alt: 'Monedas antiguas de bronce expuestas en una vitrina', title: 'Monedas y billetes de colección en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Monedas y billetes de colección</h3><p>Numismática, billetes españoles y extranjeros, álbumes y colecciones completas.</p></span></a>
-      <a class="tile tile--b" href="/abrigos-pieles-antiguos-barcelona/">${img('abrigos-piel-percha', { alt: 'Abrigos de piel de distintos tonos colgados en una percha', title: 'Compra de abrigos de piel y peletería antigua en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Pieles y abrigos de piel</h3><p>Visón, astracán, estolas y peletería de época.</p></span></a>
+      <a class="tile tile--b" href="/abrigos-pieles-antiguos-barcelona/">${img('abrigos-piel-percha', { alt: 'Manguito de piel clara de época con colas oscuras', title: 'Compra de abrigos de piel y peletería antigua en Barcelona', sizes: '(max-width:900px) 100vw, 50vw' })}<span class="tile__body"><h3>Pieles y abrigos de piel</h3><p>Visón, astracán, estolas y peletería de época.</p></span></a>
       <a class="tile tile--c" href="/joyas-antiguas-barcelona/">${img('collar-joya-antigua', { alt: 'Broche libélula de época con alas esmaltadas translúcidas y piedras', title: 'Compra de joyas antiguas en Barcelona', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Joyas antiguas</h3><p>Collares, broches y pulseras de época.</p></span></a>
       <a class="tile tile--d" href="/especialidades/#modernismo">${img('puerta-vidriera-modernista', { alt: 'Puerta modernista con vidriera esmaltada y marco de estuco en Barcelona', title: 'Arte y vidrieras modernistas', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Arte modernista catalán</h3><p>Vidrieras, mobiliario, cerámica y forja.</p></span></a>
       <a class="tile tile--e" href="/especialidades/#mobiliario">${img('salon-espejos', { alt: 'Salón señorial con espejo dorado, marcos tallados y mobiliario de época', title: 'Mobiliario y espejos de época', sizes: '(max-width:900px) 100vw, 33vw' })}<span class="tile__body"><h3>Mobiliario de época</h3><p>Aparadores, escritorios, vitrinas y espejos.</p></span></a>
@@ -259,7 +259,7 @@ ${pageHero({
   eyebrow: 'Herencias y lotes completos',
   h1: 'Compra de herencias y antigüedades <em>en Barcelona y Cataluña</em>',
   lead: 'Valoramos la vivienda entera, le hacemos una oferta por escrito, pagamos por transferencia y retiramos las piezas. Con tiempo, tacto y total discreción.',
-  image: img('armario-vitrina', { alt: 'Armario vitrina de caoba tallada y alfombra roja en una casa señorial', title: 'Compra de herencias con mobiliario de época en Cataluña', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
+  image: img('armario-vitrina', { alt: 'Armario de marquetería con motivos florales sobre patas torneadas', title: 'Compra de herencias con mobiliario de época en Cataluña', sizes: '(max-width:900px) 100vw, 45vw', eager: true }),
   crumbs: [{ href: path, label: 'Compra de herencias' }],
 })}
 
@@ -768,13 +768,13 @@ const pieles = () => categoryPage({
   eyebrow: 'Peletería de época',
   h1: 'Compra y tasación de abrigos de piel <em>y pieles antiguas en Barcelona</em>',
   lead: 'Valoramos y compramos abrigos de piel vintage, estolas, capas y peletería antigua. Tasación gratuita a domicilio, con total discreción y pago por transferencia.',
-  hero: { key: 'abrigos-piel-percha', alt: 'Abrigos de piel de varios tonos colgados en una percha', title: 'Abrigos de piel y peletería de época' },
+  hero: { key: 'abrigos-piel-percha', alt: 'Manguito de piel clara de época con colas oscuras', title: 'Abrigos de piel y peletería de época' },
   split: { eyebrow: 'Cómo se valora', h2: 'Qué mira un <em>peletero</em> en cada abrigo', prose: [
     'El valor de un abrigo de piel depende de la <strong>calidad de la piel</strong>, de su confección y de la casa que lo hizo, de la talla, del estado del forro y de la demanda actual. Los abrigos bien guardados, en armario ventilado, conservan mucho mejor su valor.',
     'Para ciertas especies puede ser necesaria documentación de origen conforme a la normativa vigente; se lo explicamos durante la visita.' ],
     key: 'abrigo-vison', alt: 'Abrigo de piel largo de tono miel colgado de una percha', title: 'Valoración de un abrigo de piel antiguo' },
   wants: { h2: 'De la estola <em>al abrigo largo</em>', items: ['Abrigos largos y chaquetas de visón, astracán y otras pieles', 'Estolas, capas, cuellos y manguitos', 'Prendas de peleteros y casas de moda históricas', 'Abrigos heredados, con o sin etiqueta', 'Complementos de época que acompañan a la herencia'] },
-  second: { key: 'abrigos-piel-percha', alt: 'Abrigos de piel de distintos tonos en una percha', title: 'Vestuario de peletería para valorar' },
+  second: { key: 'manguito-piel-oscura', alt: 'Manguito de piel oscura y brillante de época', title: 'Complementos de peletería para valorar' },
   stepsTitle: 'Cómo preparar <em>sus prendas</em>',
   steps: [['No lo lave ni lo trate', 'La piel es delicada: evite tintorerías y productos de limpieza.'], ['Guárdelo ventilado', 'En funda de tela transpirable, nunca de plástico.'], ['Fotografíe etiqueta y forro', 'La etiqueta de la casa y el estado del forro importan.'], ['Reúna lo que sepa', 'Quién lo llevó, cuándo y dónde se compró.']],
   faqTitle: 'Sobre <em>abrigos de piel</em>',

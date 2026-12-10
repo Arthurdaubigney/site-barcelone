@@ -137,8 +137,10 @@ export function page({ path, title, description, body, schema = [], ogImage = '/
   const url = abs(path);
   const graph = [businessSchema(), websiteSchema(), ...schema];
   const ld = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g)}</script>`).join('\n');
+  // Si la imagen no llega al ancho pedido, se usa el mayor disponible.
+  const preW = preloadImg ? (imgSrcset(preloadImg.key).split(',').map((x) => Number(x.trim().split(' ')[1].replace('w', ''))).filter((w) => w <= preloadImg.w).pop() || preloadImg.w) : 0;
   const pre = preloadImg
-    ? `<link rel="preload" as="image" href="/img/${preloadImg.key}-${preloadImg.w}.webp" imagesrcset="${imgSrcset(preloadImg.key)}" imagesizes="${preloadImg.sizes}" fetchpriority="high">`
+    ? `<link rel="preload" as="image" href="/img/${preloadImg.key}-${preW}.webp" imagesrcset="${imgSrcset(preloadImg.key)}" imagesizes="${preloadImg.sizes}" fetchpriority="high">`
     : '';
   return `<!doctype html>
 <html lang="${site.lang}" data-type="service">

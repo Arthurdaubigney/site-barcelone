@@ -78,10 +78,10 @@
     "license": "CC BY-SA 3.0"
   },
   "tienda-viajes-antiguos": {
-    "file": "Paris - Vintage travel gear seller at the marche Dauphine - 5212.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Paris_-_Vintage_travel_gear_seller_at_the_marche_Dauphine_-_5212.jpg",
-    "author": "Jorge Royan (talk · contribs)",
-    "license": "CC BY-SA 3.0"
+    "file": "Grand Salon from the Hôtel de Tessé, Paris (Met Museum, n.º 199118)",
+    "url": "https://www.metmuseum.org/art/collection/search/199118",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 (dominio público)"
   },
   "jarrones-art-nouveau": {
     "file": "2018.05.14 Antique LIMOGES Porcelain COLLECTION of TATIANA MARKINA.jpg",
@@ -102,10 +102,10 @@
     "license": "CC BY-SA 4.0"
   },
   "armario-vitrina": {
-    "file": "Antique mirrors 72.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Antique_mirrors_72.jpg",
-    "author": "CNEcija12345",
-    "license": "CC BY-SA 4.0"
+    "file": "Cabinet on stand (Met Museum, n.º 208523)",
+    "url": "https://www.metmuseum.org/art/collection/search/208523",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 (dominio público)"
   },
   "monedas-bronce-vitrina": {
     "file": "Roman coins Augst museum.jpg",
@@ -126,10 +126,10 @@
     "license": "CC0"
   },
   "abrigos-piel-percha": {
-    "file": "Secondhand vintage fur coats and shawls in Prague shop.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Secondhand_vintage_fur_coats_and_shawls_in_Prague_shop.jpg",
-    "author": "MAKY.OREL",
-    "license": "CC0"
+    "file": "Muff (Met Museum, n.º 104209)",
+    "url": "https://www.metmuseum.org/art/collection/search/104209",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 (dominio público)"
   },
   "abrigo-vison": {
     "file": "Aleutian mink fur coat 1950 (1).jpg",
@@ -152,6 +152,12 @@
   "broche-perlas": {
     "file": "Brooch (Met Museum, n.º 702563)",
     "url": "https://www.metmuseum.org/art/collection/search/702563",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 (dominio público)"
+  },
+  "manguito-piel-oscura": {
+    "file": "Muff (Met Museum, n.º 104701)",
+    "url": "https://www.metmuseum.org/art/collection/search/104701",
     "author": "The Metropolitan Museum of Art",
     "license": "CC0 (dominio público)"
   }
