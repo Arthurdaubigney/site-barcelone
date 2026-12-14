@@ -56,8 +56,9 @@ for (const { p, html } of outputs) {
 // sitemap, robots
 const base = site.url.replace(/\/$/, '');
 const today = new Date().toISOString().slice(0, 10);
-writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls].map((u) => `  <url><loc>${base}${u}</loc><lastmod>${today}</lastmod><priority>${u === '/' ? '1.0' : '0.8'}</priority></url>`).join('\n')}\n</urlset>\n`);
-writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
+if (site.indexable) writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls].map((u) => `  <url><loc>${base}${u}</loc><lastmod>${today}</lastmod><priority>${u === '/' ? '1.0' : '0.8'}</priority></url>`).join('\n')}\n</urlset>\n`);
+// Se deja rastrear (Allow) para que los buscadores lean el noindex; sin Sitemap.
+writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n${site.indexable ? `\nSitemap: ${base}/sitemap.xml\n` : ''}`);
 
 console.log(`✔ ${pages.length} páginas generadas en dist/`);
 if (warn.length) console.log('\nAvisos SEO:\n' + warn.map((w) => ' · ' + w).join('\n'));

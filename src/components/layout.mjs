@@ -151,7 +151,7 @@ export function page({ path, title, description, body, schema = [], ogImage = '/
 <meta name="description" content="${esc(description)}">
 <meta name="page-type" content="service">
 <meta name="site-kind" content="other">
-<meta name="robots" content="${noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'}">
+<meta name="robots" content="${noindex || !site.indexable ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'}">
 <meta name="theme-color" content="#3b4128">
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="es-ES" href="${url}">

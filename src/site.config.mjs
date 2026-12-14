@@ -5,6 +5,11 @@ export const site = {
   name: 'Casa Memoria',
   legalLine: 'Casa Memoria · Anticuarios a domicilio',
   tagline: 'Anticuarios a domicilio en Barcelona y toda España',
+  // Página de destino para anuncios: NO se indexa en buscadores (noindex en todas
+  // las páginas, sin sitemap y cabecera X-Robots-Tag). Poner true para volver a indexar
+  // (y quitar la cabecera X-Robots-Tag de vercel.json).
+  indexable: false,
+
   lang: 'es',
   locale: 'es_ES',
 
